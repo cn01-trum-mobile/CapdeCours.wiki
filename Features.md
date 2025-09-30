@@ -1,7 +1,8 @@
 # ✨ Core Features
 - Chụp nhanh & phân loại tự động theo thời khóa biểu.  
 - Ảnh được tổ chức khoa học theo cấu trúc định sẵn.  
-- Giao diện trực quan, dễ sử dụng.  
+- Giao diện lưu trữ trực quan, dễ sử dụng.  
+- Tìm kiếm ảnh theo tên/buổi học/môn học.
 
 # 🌟 Nice-to-have Features
 - Ghi chú (note) dưới ảnh.  
