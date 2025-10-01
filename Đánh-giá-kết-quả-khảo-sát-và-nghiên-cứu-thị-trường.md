@@ -23,7 +23,7 @@ leading: 0.52em,
 -   Đa số thuộc nhóm 18–22 tuổi, chủ yếu là học sinh/sinh viên.
 -   Khảo sát đã tiếp cận đúng đối tượng mục tiêu.
 
-<figure>
+<figure align="center">
   <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;">
   <figcaption>Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát</figcaption>
 </figure>
