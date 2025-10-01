@@ -26,7 +26,7 @@ leading: 0.52em,
 <div style="display: flex; flex-direction: column; align-items: center;">
   <figure>
     <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;"><br/>
-    <figcaption style="text-align: center;">Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát</figcaption> 
+    <figcaption align="center">Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát</figcaption> 
   </figure>
 </div>
 
@@ -40,14 +40,14 @@ leading: 0.52em,
 <div style="display: flex; flex-direction: column; align-items: center;">
   <figure>
     <img src="./images/tansuat.png" alt="Tần suất chụp ảnh bài giảng của sinh viên" style="width:80%;"><br/>
-    <figcaption style="text-align: center;">Tần suất chụp ảnh bài giảng của sinh viên</figcaption>
+    <figcaption align="center">Tần suất chụp ảnh bài giảng của sinh viên</figcaption>
   </figure>
 </div>
 
 <div style="display: flex; flex-direction: column; align-items: center;">
   <figure>
     <img src="./images/luutruanh.png" alt="Các cách lưu trữ ảnh bài giảng phổ biến" style="width:80%;"><br/>
-    <figcaption style="text-align: center;">Các cách lưu trữ ảnh bài giảng phổ biến</figcaption>
+    <figcaption align="center">Các cách lưu trữ ảnh bài giảng phổ biến</figcaption>
   </figure>
 </div>
 
