@@ -20,112 +20,143 @@ leading: 0.52em,
 
 ### Độ tuổi & nghề nghiệp của người tham gia khảo sát
 
--   Đa số thuộc nhóm 18–22 tuổi, chủ yếu là học sinh/sinh viên.
--   Khảo sát đã tiếp cận đúng đối tượng mục tiêu.
+- Đa số thuộc nhóm 18–22 tuổi, chủ yếu là học sinh/sinh viên.  
+- Khảo sát đã tiếp cận đúng đối tượng mục tiêu.  
 
-<figure align="center">
-  <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;">
-  <figcaption>Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát</figcaption>
-</figure>
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;">
+    <figcaption style="text-align: center;">Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát</figcaption>
+  </figure>
+</div>
 
 ### Thói quen chụp & lưu trữ ảnh bài giảng
 
--   Sinh viên thường xuyên chụp ảnh bài giảng bằng điện thoại.
--   Cách lưu trữ phổ biến: lưu trực tiếp trên điện thoại, gửi vào Zalo/Messenger, hoặc tải lên Drive.
--   Việc lưu trữ chưa có hệ thống nên ảnh dễ lẫn với ảnh đời thường.
--   Nhiều sinh viên không dùng ứng dụng chuyên biệt nào để quản lý ảnh bài giảng.
+- Sinh viên thường xuyên chụp ảnh bài giảng bằng điện thoại.  
+- Cách lưu trữ phổ biến: lưu trực tiếp trên điện thoại, gửi vào Zalo/Messenger, hoặc tải lên Drive.  
+- Việc lưu trữ chưa có hệ thống nên ảnh dễ lẫn với ảnh đời thường.  
+- Nhiều sinh viên không dùng ứng dụng chuyên biệt nào để quản lý ảnh bài giảng.  
 
-<figure>
-  <img src="./images/tansuat.png" alt="Tần suất chụp ảnh bài giảng của sinh viên" style="width:80%;">
-  <figcaption>Tần suất chụp ảnh bài giảng của sinh viên</figcaption>
-</figure>
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/tansuat.png" alt="Tần suất chụp ảnh bài giảng của sinh viên" style="width:80%;">
+    <figcaption style="text-align: center;">Tần suất chụp ảnh bài giảng của sinh viên</figcaption>
+  </figure>
+</div>
 
-<figure>
-  <img src="./images/luutruanh.png" alt="Các cách lưu trữ ảnh bài giảng phổ biến" style="width:80%;">
-  <figcaption>Các cách lưu trữ ảnh bài giảng phổ biến</figcaption>
-</figure>
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/luutruanh.png" alt="Các cách lưu trữ ảnh bài giảng phổ biến" style="width:80%;">
+    <figcaption style="text-align: center;">Các cách lưu trữ ảnh bài giảng phổ biến</figcaption>
+  </figure>
+</div>
 
-<figure>
-  <img src="./images/ungdung.png" alt="Các ứng dụng hiện được sinh viên dùng để lưu ảnh bài giảng" style="width:80%;">
-  <figcaption>Các ứng dụng hiện được sinh viên dùng để lưu ảnh bài giảng</figcaption>
-</figure>
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/ungdung.png" alt="Các ứng dụng hiện được sinh viên dùng để lưu ảnh bài giảng" style="width:80%;">
+    <figcaption style="text-align: center;">Các ứng dụng hiện được sinh viên dùng để lưu ảnh bài giảng</figcaption>
+  </figure>
+</div>
 
 ### Khó khăn khi ảnh để lẫn với ảnh khác
 
--   Nhiều sinh viên đánh giá mức độ khó khăn khi tìm lại ảnh ở mức 4–5/5.
--   Việc tìm lại ảnh chụp bài giảng rất khó khăn, khiến sinh viên cảm thấy bất tiện.
+- Nhiều sinh viên đánh giá mức độ khó khăn khi tìm lại ảnh ở mức 4–5/5.  
+- Việc tìm lại ảnh chụp bài giảng rất khó khăn, khiến sinh viên cảm thấy bất tiện.  
 
-<figure>
-  <img src="./images/khokhitim.png" alt="Mức độ khó khăn khi ảnh bài giảng để lẫn với ảnh khác" style="width:80%;">
-  <figcaption>Mức độ khó khăn khi ảnh bài giảng để lẫn với ảnh khác</figcaption>
-</figure>
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/khokhitim.png" alt="Mức độ khó khăn khi ảnh bài giảng để lẫn với ảnh khác" style="width:80%;">
+    <figcaption style="text-align: center;">Mức độ khó khăn khi ảnh bài giảng để lẫn với ảnh khác</figcaption>
+  </figure>
+</div>
 
 ### Thói quen phân loại ảnh
 
--   Khảo sát cho thấy sinh viên thường không phân loại ảnh bài giảng hoặc chỉ thỉnh thoảng phân loại.
+- Khảo sát cho thấy sinh viên thường không phân loại ảnh bài giảng hoặc chỉ thỉnh thoảng phân loại.  
 
-<figure>
-  <img src="./images/cophanloai.png" alt="Tỷ lệ sinh viên có phân loại và không phân loại ảnh bài giảng" style="width:80%;">
-  <figcaption>Tỷ lệ sinh viên có phân loại và không phân loại ảnh bài giảng</figcaption>
-</figure>
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/cophanloai.png" alt="Tỷ lệ sinh viên có phân loại và không phân loại ảnh bài giảng" style="width:80%;">
+    <figcaption style="text-align: center;">Tỷ lệ sinh viên có phân loại và không phân loại ảnh bài giảng</figcaption>
+  </figure>
+</div>
 
--   Với sinh viên có phân loại bài giảng: thường tạo album/thư mục thủ công và quản lý thiếu hệ thống. Dù vậy sinh viên vẫn cảm thấy việc phân loại tốn nhiều thời gian và khó duy trì và khó tìm lại được ảnh khi cần.
+- Với sinh viên có phân loại bài giảng: thường tạo album/thư mục thủ công và quản lý thiếu hệ thống. Dù vậy sinh viên vẫn cảm thấy việc phân loại tốn nhiều thời gian và khó duy trì và khó tìm lại được ảnh khi cần.  
 
-<figure>
-  <img src="./images/tonthoigian.png" alt="Thời gian khi phân loại ảnh" style="width:80%;">
-  <figcaption>Mức độ tốn kém thời gian khi phân loại ảnh</figcaption>
-</figure>
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/tonthoigian.png" alt="Thời gian khi phân loại ảnh" style="width:80%;">
+    <figcaption style="text-align: center;">Mức độ tốn kém thời gian khi phân loại ảnh</figcaption>
+  </figure>
+</div>
 
-<figure>
-  <img src="./images/thaotac.png" alt="Thao tác phân loại ảnh" style="width:80%;">
-  <figcaption>Mức độ khó khăn của thao tác phân loại ảnh</figcaption>
-</figure>
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/thaotac.png" alt="Thao tác phân loại ảnh" style="width:80%;">
+    <figcaption style="text-align: center;">Mức độ khó khăn của thao tác phân loại ảnh</figcaption>
+  </figure>
+</div>
 
-<figure>
-  <img src="./images/kotimdc.png" alt="Việc không tìm được ảnh khi cần" style="width:80%;">
-  <figcaption>Tỷ lệ sinh viên có thực hiện phân loại ảnh nhưng không tìm được ảnh khi cần</figcaption>
-</figure>
--   Với sinh viên không phân loại bài giảng: sinh viên cảm thấy việc phân loại khá tốn thời gian và cũng không biết cách quản lý ảnh chụp hiệu quả.
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/kotimdc.png" alt="Việc không tìm được ảnh khi cần" style="width:80%;">
+    <figcaption style="text-align: center;">Tỷ lệ sinh viên có thực hiện phân loại ảnh nhưng không tìm được ảnh khi cần</figcaption>
+  </figure>
+</div>
 
-<figure>
-  <img src="./images/lidoko.png" alt="Lý do sinh viên không phân loại ảnh bài giảng" style="width:80%;">
-  <figcaption>Lý do sinh viên không phân loại ảnh bài giảng</figcaption>
-</figure>
+- Với sinh viên không phân loại bài giảng: sinh viên cảm thấy việc phân loại khá tốn thời gian và cũng không biết cách quản lý ảnh chụp hiệu quả.  
 
-<figure>
-  <img src="./images/tocdotimkiem.png" alt="Thời gian khi tìm lại ảnh" style="width:80%;">
-  <figcaption>Mức độ tốn kém thời gian khi tìm lại ảnh bài giảng</figcaption>
-</figure>
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/lidoko.png" alt="Lý do sinh viên không phân loại ảnh bài giảng" style="width:80%;">
+    <figcaption style="text-align: center;">Lý do sinh viên không phân loại ảnh bài giảng</figcaption>
+  </figure>
+</div>
 
-<figure>
-  <img src="./images/kotimdcb.png" alt="Việc không tìm được ảnh khi cần (2)" style="width:80%;">
-  <figcaption>Tỷ lệ sinh viên không thực hiện phân loại ảnh không tìm được ảnh khi cần</figcaption>
-</figure>
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/tocdotimkiem.png" alt="Thời gian khi tìm lại ảnh" style="width:80%;">
+    <figcaption style="text-align: center;">Mức độ tốn kém thời gian khi tìm lại ảnh bài giảng</figcaption>
+  </figure>
+</div>
 
--   Điểm chung: sinh viên đều gặp khó khăn khi phân loại ảnh và tìm lại ảnh.
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/kotimdcb.png" alt="Việc không tìm được ảnh khi cần (2)" style="width:80%;">
+    <figcaption style="text-align: center;">Tỷ lệ sinh viên không thực hiện phân loại ảnh không tìm được ảnh khi cần</figcaption>
+  </figure>
+</div>
+
+- Điểm chung: sinh viên đều gặp khó khăn khi phân loại ảnh và tìm lại ảnh.  
 
 ### Mức độ cần thiết của một ứng dụng hỗ trợ
 
--   Đa số đánh giá mức cần thiết từ 4–5/5, cho thấy nhu cầu rất cao đối với ứng dụng hỗ trợ sinh viên phân loại ảnh chụp bài giảng.
+- Đa số đánh giá mức cần thiết từ 4–5/5, cho thấy nhu cầu rất cao đối với ứng dụng hỗ trợ sinh viên phân loại ảnh chụp bài giảng.  
 
-<figure>
-  <img src="./images/canthiet.png" alt="Mức độ cần thiết của một ứng dụng phân loại ảnh theo đánh giá của sinh viên" style="width:80%;">
-  <figcaption>Mức độ cần thiết của một ứng dụng phân loại ảnh theo đánh giá của sinh viên</figcaption>
-</figure>
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/canthiet.png" alt="Mức độ cần thiết của một ứng dụng phân loại ảnh theo đánh giá của sinh viên" style="width:80%;">
+    <figcaption style="text-align: center;">Mức độ cần thiết của một ứng dụng phân loại ảnh theo đánh giá của sinh viên</figcaption>
+  </figure>
+</div>
 
--   Tính năng mong muốn nhất: tự động phân loại theo lịch học, tìm kiếm theo môn/ngày học, và gợi ý môn học khi chụp ảnh.
+- Tính năng mong muốn nhất: tự động phân loại theo lịch học, tìm kiếm theo môn/ngày học, và gợi ý môn học khi chụp ảnh.  
 
-<figure>
-  <img src="./images/tinhnang.png" alt="Các tính năng được sinh viên mong muốn nhất" style="width:80%;">
-  <figcaption>Các tính năng được sinh viên mong muốn nhất</figcaption>
-</figure>
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/tinhnang.png" alt="Các tính năng được sinh viên mong muốn nhất" style="width:80%;">
+    <figcaption style="text-align: center;">Các tính năng được sinh viên mong muốn nhất</figcaption>
+  </figure>
+</div>
 
--   Luồng sử dụng phù hợp nhất: Nhiều người ưa chuộng luồng “chụp ảnh → app tự động tạo thư mục & phân loại”, thể hiện rõ xu hướng ưu tiên sự tự động và tiện lợi.
+- Luồng sử dụng phù hợp nhất: Nhiều người ưa chuộng luồng “chụp ảnh → app tự động tạo thư mục & phân loại”, thể hiện rõ xu hướng ưu tiên sự tự động và tiện lợi.  
 
-<figure>
-  <img src="./images/luong.png" alt="Luồng sử dụng ứng dụng mong muốn: chụp ảnh → app tự động phân loại" style="width:80%;">
-  <figcaption>Luồng sử dụng ứng dụng mong muốn: chụp ảnh → app tự động phân loại</figcaption>
-</figure>
+<div style="display: flex; flex-direction: column; align-items: center;">
+  <figure>
+    <img src="./images/luong.png" alt="Luồng sử dụng ứng dụng mong muốn: chụp ảnh → app tự động phân loại" style="width:80%;">
+    <figcaption style="text-align: center;">Luồng sử dụng ứng dụng mong muốn: chụp ảnh → app tự động phân loại</figcaption>
+  </figure>
+</div>
 
 ## Rút ra insight & đánh giá giả định ban đầu
 
