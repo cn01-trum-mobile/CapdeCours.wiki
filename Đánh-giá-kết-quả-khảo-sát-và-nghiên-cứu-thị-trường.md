@@ -40,7 +40,7 @@ leading: 0.52em,
 <div style="display: flex; flex-direction: column; align-items: center;">
   <figure>
     <img src="./images/tansuat.png" alt="Tần suất chụp ảnh bài giảng của sinh viên" style="width:80%;"><br/>
-    <figcaption align="center">Tần suất chụp ảnh bài giảng của sinh viên</figcaption>
+    > <figcaption align="center">Tần suất chụp ảnh bài giảng của sinh viên</figcaption>
   </figure>
 </div>
 
