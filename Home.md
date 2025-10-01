@@ -1,12 +1,34 @@
-# 📸 Quản lý ảnh chụp bài giảng cho Sinh viên
+# 📸 Quản lý Ảnh Chụp Bài Giảng cho Sinh viên
 
-## 🎯 Tổng quan
-Sinh viên đi học thường có thói quen chụp ảnh bài giảng trên bảng hoặc slide chiếu.  
-Ứng dụng này ra đời nhằm giải quyết *nỗi đau (pain point)* đó: giúp sinh viên **chụp nhanh – lưu gọn – tìm dễ**.
+## 🎯 Giới thiệu
+Trong môi trường học tập hiện đại, việc **chụp ảnh bài giảng** (từ bảng viết tay hoặc slide trình chiếu) đã trở thành thói quen quen thuộc của sinh viên.  
+Tuy nhiên, sau một thời gian, số lượng ảnh tăng lên khiến việc **lưu trữ – phân loại – tìm kiếm** trở nên khó khăn.  
 
-👉 Các mục trong wiki:
-- [Vấn đề & Giải pháp](Problem-Solution)
-- [Tính năng](Features)
-- [Business Model Canvas](Business-model-canvas)
-- [Roadmap](Roadmap)
-- [Đối tượng thử nghiệm](Testing)
+Ứng dụng này được phát triển nhằm **giải quyết triệt để vấn đề trên**, giúp sinh viên:
+- 📷 **Chụp nhanh** mà không bỏ lỡ nội dung quan trọng  
+- 🗂️ **Lưu trữ gọn gàng**, có hệ thống  
+- 🔍 **Tìm kiếm dễ dàng** khi cần xem lại  
+
+---
+
+## 🌟 Mục tiêu
+- Tạo ra một công cụ **thân thiện với sinh viên**, tập trung vào **sự tiện lợi và tốc độ**.  
+- Hỗ trợ sinh viên **quản lý tri thức cá nhân** một cách hiệu quả hơn.  
+- Cung cấp nền tảng để mở rộng sang các tính năng nâng cao (như nhận diện chữ viết, chia sẻ nhóm học tập, đồng bộ đám mây).  
+
+---
+
+## 📚 Nội dung Wiki
+Để hiểu rõ hơn về dự án, vui lòng tham khảo các mục sau:  
+
+- 🔎 [Vấn đề & Giải pháp](Problem-Solution)  
+- ⚙️ [Tính năng](Features)  
+- 📊 [Khảo sát & Nghiên cứu](Đánh-giá-kết-quả-khảo-sát-và-nghiên-cứu-thị-trường)  
+- 🧩 [Business Model Canvas](Business-model-canvas)  
+- 🗺️ [Lộ trình phát triển (Roadmap)](Roadmap)  
+- 👥 [Đối tượng thử nghiệm](Testing)  
+
+---
+
+## 💡 Tầm nhìn
+Ứng dụng không chỉ dừng lại ở việc **lưu ảnh bài giảng**, mà còn hướng tới trở thành một **trợ lý học tập số** cho sinh viên, hỗ trợ việc quản lý, chia sẻ và khai thác kiến thức hiệu quả.  
