@@ -8,6 +8,7 @@ Cho phép người dùng đăng nhập bằng tài khoản Google để đồng 
 <p align="center">
 <img width="80%" alt="Login" src="https://github.com/user-attachments/assets/596db549-ac00-4c85-b125-ee43834b26fe" />
 </p>
+
 **Luồng chi tiết:**
 
 1. Nếu chưa thực hiện đăng nhập, người dùng được chuyển đến **màn hình đăng nhập**.
@@ -50,6 +51,7 @@ Cho phép người dùng xem lại ảnh đã chụp và tìm kiếm ảnh theo 
 <p align="center">
 <img width="70%" alt="Gallery" src="https://github.com/user-attachments/assets/c7e4bfda-bed3-400d-85ed-96f612940c90" />
 </p>
+
 **Luồng chi tiết:**
 
 1. Người dùng truy cập **màn hình Thư viện (Gallery)**.
