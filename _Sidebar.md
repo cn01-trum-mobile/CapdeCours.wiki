@@ -8,7 +8,6 @@
 ### ⚙️ Sản phẩm
 - [Tính năng chính](Features) – Danh sách & mô tả chi tiết  
 - [Business Model Canvas](Business-model-canvas) – Phân tích mô hình kinh doanh  
-- [Roadmap phát triển](Roadmap) – Lộ trình & kế hoạch triển khai  
 
 ### 👥 Người dùng
 - [Đối tượng thử nghiệm](Testing) – Ai sẽ tham gia giai đoạn beta  
