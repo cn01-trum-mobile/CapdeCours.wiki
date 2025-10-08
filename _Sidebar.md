@@ -6,7 +6,7 @@
 - [Khảo sát & Nghiên cứu](Đánh-giá-kết-quả-khảo-sát-và-nghiên-cứu-thị-trường) – Kết quả khảo sát, dữ liệu thị trường  
 
 ### ⚙️ Sản phẩm
-- [Tính năng chính](Features) – Danh sách & mô tả chi tiết  
+- [MVP Features](MVP-Features) – Các tính năng trong phiên bản đầu tiên
 - [Business Model Canvas](Business-model-canvas) – Phân tích mô hình kinh doanh  
 
 ### 👥 Người dùng
