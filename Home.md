@@ -11,6 +11,21 @@ Tuy nhiên, sau một thời gian, số lượng ảnh tăng lên khiến việc
 - 🔍 **Tìm kiếm dễ dàng** khi cần xem lại  
 
 ---
+## ✨ Core Features
+- Chụp nhanh & phân loại tự động theo thời khóa biểu.  
+- Ảnh được tổ chức khoa học theo cấu trúc định sẵn.  
+- Giao diện lưu trữ trực quan, dễ sử dụng.  
+- Tìm kiếm ảnh theo tên/buổi học/môn học.
+
+## 🌟 Nice-to-have Features
+- Ghi chú (note) dưới ảnh.  
+- Recap cuối tuần: tổng hợp ảnh đã chụp.  
+- Chia sẻ ảnh cho bạn bè.  
+- Import ảnh từ thư viện ngoài.  
+- Ảnh chụp ngoài giờ → mục *“Ảnh lang thang”*.  
+- Ứng dụng hoạt động *offline*.  
+
+---
 
 ## 🌟 Mục tiêu
 - Tạo ra một công cụ **thân thiện với sinh viên**, tập trung vào **sự tiện lợi và tốc độ**.  
@@ -23,10 +38,8 @@ Tuy nhiên, sau một thời gian, số lượng ảnh tăng lên khiến việc
 Để hiểu rõ hơn về dự án, vui lòng tham khảo các mục sau:  
 
 - 🔎 [Vấn đề & Giải pháp](Problem-Solution)  
-- ⚙️ [Tính năng](Features)  
 - 📊 [Khảo sát & Nghiên cứu](Đánh-giá-kết-quả-khảo-sát-và-nghiên-cứu-thị-trường)  
 - 🧩 [Business Model Canvas](Business-model-canvas)  
-- 🗺️ [Lộ trình phát triển (Roadmap)](Roadmap)  
 - 👥 [Đối tượng thử nghiệm](Testing)  
 
 ---
