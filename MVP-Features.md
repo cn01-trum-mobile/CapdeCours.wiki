@@ -23,9 +23,9 @@ Phiên bản **MVP** của ứng dụng **Quản lý Ảnh Chụp Bài Giảng c
 ### 1.2. Auto Classification (Phân loại ảnh tự động theo TKB)
 
 -   **Mô tả:**
-
-    -   Ứng dụng tự động phân loại ảnh dựa trên **thời khóa biểu đã nhập trước** (hoặc đồng bộ từ Google Calendar ở bản nâng cao).
-    -   Mỗi ảnh được gắn tag/bộ lọc theo môn học, ngày học, buổi học.
+    -   Người dùng đăng nhập thông qua tài khoản Google và tự động đồng bộ dữ liệu thời khóa biểu từ Google Calendar vào ứng dụng.
+    -   Ứng dụng tự động phân loại ảnh dựa trên **thời khóa biểu đã nhập**.
+    -   Mỗi ảnh được đặt tên theo môn học, ngày học, buổi học.
     -   Ảnh được lưu trong thư mục có tổ chức, ví dụ: `[Môn học]_[Buổi học]_[Thời gian]`.
 
 -   **Đánh giá**
