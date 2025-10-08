@@ -23,20 +23,12 @@ leading: 0.52em,
 - Đa số thuộc nhóm 18–22 tuổi, chủ yếu là học sinh/sinh viên.  
 - Khảo sát đã tiếp cận đúng đối tượng mục tiêu.  
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr>
-      <td style="text-align: center;">
-        <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;">
-      </td>
-    </tr>
-    <tr>
-      <td style="text-align: center; font-style: italic;">
+<p align="center">
+      <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;">
+      <p style="text-align: center; font-style: italic;">
         Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát
-      </td>
-    </tr>
-  </table>
-</div>
+      </p>
+</p>
 
 ### Thói quen chụp & lưu trữ ảnh bài giảng
 
