@@ -25,7 +25,7 @@ leading: 0.52em,
 
 <p align="center">
       <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;">
-      <p style="text-align: center; font-style: italic;">
+      <p align="center" strong>
         Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát
       </p>
 </p>
