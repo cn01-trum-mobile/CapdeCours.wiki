@@ -34,12 +34,15 @@ Cho phép người dùng chụp ảnh, hệ thống phân loại ảnh theo lị
 
 **Luồng chi tiết:**
 
-1. Người dùng truy cập **màn hình chụp ảnh**.
-2. Nhấn nút **"Chụp ảnh"**.
-3. Ảnh được lưu tạm thời trong hệ thống.
-4. Hệ thống gọi **module phân loại** để nhận diện nội dung ảnh.
-5. Dựa trên thời gian và môn học trong lịch, ảnh được đặt tên và lưu vào đúng thư mục thư viện (gallery) .
-6. Người dùng vẫn ở **màn hình chụp ảnh** để tiếp tục chụp ảnh khác.
+1. Người dùng truy cập **màn hình chụp ảnh**.  
+2. Nhấn nút **"Chụp ảnh"**.  
+3. Ảnh được **lưu tạm thời** trong hệ thống.  
+4. Ứng dụng hiển thị **màn hình xem lại ảnh vừa chụp**, cho phép người dùng:  
+   - Nhấn **"OK"** để xác nhận lưu ảnh.  
+   - Nhấn **"Chụp lại"** để hủy ảnh và quay lại màn hình chụp.  
+5. Nếu người dùng chọn **"OK"**, hệ thống gọi **module phân loại** để nhận diện nội dung ảnh.  
+6. Dựa trên **thời gian và môn học trong lịch**, ảnh được **đặt tên và lưu vào đúng thư mục trong thư viện (gallery)**.  
+7. Sau khi lưu xong, người dùng được chuyển về **màn hình chụp ảnh** để tiếp tục chụp ảnh khác.
 
 ---
 
