@@ -445,13 +445,11 @@ _Nhận xét thực tế từng ứng dụng:_
 | **Độ ổn định (crash)**        | 0       | 0             | 0          | 0      | 0        | -->
 
 ### Nhận xét và kết luận
-
+_**Nhận xét:**_
 -   Tất cả ứng dụng đều không tự động tạo album theo buổi học và phân loại ảnh. Hầu hết ứng dụng không hỗ trợ đồng bộ thời khóa biểu, nếu có đồng bộ thì cũng phải tự phân loại, gắn ảnh thủ công. Nên khả năng nhắc nhở và xử lý “ảnh lang thang” (ảnh ngoài lịch) cũng không có.
 -   Việc đặt tên ảnh tự động theo cấu trúc _Môn_Buổi_Thời gian_ hay cấu trúc mong muốn không có.
 
-_**Kết luận:**_ Các giải pháp hiện tại chỉ giải quyết một phần nhu cầu mong muốn của người dùng (chụp nhanh, tìm kiếm theo từ khóa)
-
-nhưng _không đáp ứng được mong đợi từ insight khảo sát_:
+_**Kết luận:**_ Các giải pháp hiện tại chỉ giải quyết một phần nhu cầu mong muốn của người dùng (chụp nhanh, tìm kiếm theo từ khóa) nhưng _không đáp ứng được mong đợi từ insight khảo sát_:
 
 => giảm gánh nặng phân loại thủ công và tìm lại ảnh bài giảng theo lịch học.
 
