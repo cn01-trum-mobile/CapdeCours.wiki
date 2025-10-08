@@ -26,7 +26,7 @@ leading: 0.52em,
 <p align="center">
       <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;">
       <p align="center">
-       *** Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát***
+       *Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát*
       </p>
 </p>
 
@@ -203,7 +203,7 @@ leading: 0.52em,
 
 - Luồng sử dụng phù hợp nhất: Nhiều người ưa chuộng luồng “chụp ảnh → app tự động tạo thư mục & phân loại”, thể hiện rõ xu hướng ưu tiên sự tự động và tiện lợi.  
 
-<div style="display: flex; flex-direction: column; align-items: center;">
+<div align="center" style="display: flex; flex-direction: column;">
   <table>
     <tr><td style="text-align: center;">
       <img src="./images/luong.png" alt="Luồng sử dụng ứng dụng mong muốn: chụp ảnh → app tự động phân loại" style="width:80%;">
