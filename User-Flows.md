@@ -29,7 +29,7 @@ Cho phép người dùng đăng nhập bằng tài khoản Google để đồng 
 Cho phép người dùng chụp ảnh, hệ thống phân loại ảnh theo lịch học (từ Google Calendar) và lưu lại kết quả.
 
 <p align="center">
-<img width="75%" alt="Photo_taking" src="https://github.com/user-attachments/assets/c0d439bf-11b9-4f3c-b6eb-a935133e8afb" />
+<img width="75%" alt="Photo_taking" src="https://github.com/user-attachments/assets/90194e57-acd8-4500-85cf-f61006ac1bdb" />
 </p>
 
 **Luồng chi tiết:**
