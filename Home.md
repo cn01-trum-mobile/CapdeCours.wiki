@@ -40,6 +40,8 @@ Tuy nhiên, sau một thời gian, số lượng ảnh tăng lên khiến việc
 - 🔎 [Vấn đề & Giải pháp](Problem-Solution)  
 - 📊 [Khảo sát & Nghiên cứu](Đánh-giá-kết-quả-khảo-sát-và-nghiên-cứu-thị-trường)  
 - 🧩 [Business Model Canvas](Business-model-canvas)  
+- 🌱 [Các tính năng trong phiên bản đầu tiên](MVP-Features)
+- 📱 [Luồng tương tác của người dùng](User-Flows)
 - 👥 [Đối tượng thử nghiệm](Testing)  
 
 ---
