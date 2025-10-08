@@ -24,7 +24,7 @@ leading: 0.52em,
 - Khảo sát đã tiếp cận đúng đối tượng mục tiêu.  
 
 <p align="center">
-      <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;">
+      <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;"><br/>
       <i align="center">
        Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát
       </i>
