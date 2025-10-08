@@ -1,4 +1,5 @@
 # 📸 Quản lý Ảnh Chụp Bài Giảng cho Sinh viên
+> 💬 **"Chụp nhanh – Lưu gọn – Tìm dễ"**
 
 ## 🎯 Giới thiệu
 Trong môi trường học tập hiện đại, việc **chụp ảnh bài giảng** (từ bảng viết tay hoặc slide trình chiếu) đã trở thành thói quen quen thuộc của sinh viên.  
