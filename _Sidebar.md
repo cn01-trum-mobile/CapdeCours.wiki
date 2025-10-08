@@ -6,8 +6,9 @@
 - [Khảo sát & Nghiên cứu](Đánh-giá-kết-quả-khảo-sát-và-nghiên-cứu-thị-trường) – Kết quả khảo sát, dữ liệu thị trường  
 
 ### ⚙️ Sản phẩm
+- [Business Model Canvas](Business-model-canvas) – Phân tích mô hình kinh doanh
 - [MVP Features](MVP-Features) – Các tính năng trong phiên bản đầu tiên
-- [Business Model Canvas](Business-model-canvas) – Phân tích mô hình kinh doanh  
+- [User Flows](User-Flows) - Luồng tương tác của người dùng
 
 ### 👥 Người dùng
 - [Đối tượng thử nghiệm](Testing) – Ai sẽ tham gia giai đoạn beta  
