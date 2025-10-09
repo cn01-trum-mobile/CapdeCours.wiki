@@ -276,7 +276,7 @@ _Nhận xét thực tế từng ứng dụng:_
 </table>
 
 -   _Google Photos_: Tương tự Microsoft Lens nhưng phân loại rõ ràng hơn theo thời gian/địa điểm. Tuy nhiên không có tính năng tự động tạo album theo lịch học, và không thể thêm ảnh tải từ ngoài về.
-<table>
+<table align="center">
   <tr>
     <td align="center" width="50%">
       <img src="./images/test/photo1.jpg" width="250"><br>
@@ -300,7 +300,7 @@ _Nhận xét thực tế từng ứng dụng:_
 </table>
 
 -   _CamScanner_: Scan tài liệu, chỉnh ảnh tốt, cho phép sắp xếp theo folder nhưng vẫn cần thao tác thủ công, nhiều quảng cáo.
-<table>
+<table align="center">
   <tr>
     <td align="center" width="50%">
       <img src="./images/test/Cam1.jpg" width="250"><br>
@@ -325,7 +325,7 @@ _Nhận xét thực tế từng ứng dụng:_
 
 -   _Notion_: Có thể tạo từng page cho mỗi môn, chụp và import ảnh ngoài, đặt tên linh hoạt. Nhưng quy trình chụp lưu chậm và vẫn phải làm thủ công.
 
-<table>
+<table align="center">
   <tr>
     <td align="center" width="50%">
       <img src="./images/test/notion1.jpg" width="250"><br>
@@ -350,7 +350,7 @@ _Nhận xét thực tế từng ứng dụng:_
 
 -   _Evernote_: Hỗ trợ ghi chú kèm ảnh, tìm kiếm khá tốt, có thể liên kết với Google calendar, song vẫn không tự động gắn ảnh vào thời gian biểu tương ứng và vẫn phải tự đặt tên ảnh, ngoài ra nhiều quảng cáo.
 
-<table>
+<table align="center">
   <tr>
     <td align="center" width="50%">
       <img src="./images/test/evernote1.jpg" width="250"><br>
