@@ -122,14 +122,14 @@ leading: 0.52em,
 </p>
 
 <p align="center">
-      <img src="./images/tocdotimkiem.png" alt="Thời gian khi tìm lại ảnh" style="width:80%;">
+      <img src="./images/tocdotimkiem.png" alt="Thời gian khi tìm lại ảnh" style="width:80%;"> <br/>
       <i align="center">
        Mức độ tốn kém thời gian khi tìm lại ảnh bài giảng
       </i>
 </p>
 
 <p align="center">
-      <img src="./images/kotimdcb.png" alt="Việc không tìm được ảnh khi cần (2)" style="width:80%;">
+      <img src="./images/kotimdcb.png" alt="Việc không tìm được ảnh khi cần (2)" style="width:80%;"> <br/>
       <i align="center">
         Tỷ lệ sinh viên không thực hiện phân loại ảnh không tìm được ảnh khi cần
       </i>
@@ -252,7 +252,7 @@ _Nhận xét thực tế từng ứng dụng:_
 
 -   _Microsoft Lens_: Chụp bảng rất nét và nhanh nhưng hoàn toàn không có phân loại tự động. Mỗi ảnh phải tự đặt tên và đưa vào thư mục thủ công.
 
-<table>
+<table align="center">
   <tr>
     <td align="center" width="50%">
       <img src="./images/test/len1.jpg" width="250"><br>
