@@ -37,139 +37,109 @@ leading: 0.52em,
 - Việc lưu trữ chưa có hệ thống nên ảnh dễ lẫn với ảnh đời thường.  
 - Nhiều sinh viên không dùng ứng dụng chuyên biệt nào để quản lý ảnh bài giảng.  
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr><td style="text-align: center;">
-      <img src="./images/tansuat.png" alt="Tần suất chụp ảnh bài giảng của sinh viên" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
-      Tần suất chụp ảnh bài giảng của sinh viên
-    </td></tr>
-  </table>
-</div>
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr><td style="text-align: center;">
-      <img src="./images/luutruanh.png" alt="Các cách lưu trữ ảnh bài giảng phổ biến" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
+<p align="center">
+      <img src="./images/tansuat.png" alt="Tần suất chụp ảnh bài giảng của sinh viên" style="width:80%;"><br/>
+      <i align="center">
+       Tần suất chụp ảnh bài giảng của sinh viên
+      </i>
+</p>
+
+
+<p align="center">
+      <img src="./images/luutruanh.png" alt="Các cách lưu trữ ảnh bài giảng phổ biến" style="width:80%;"><br/>
+      <i align="center">
       Các cách lưu trữ ảnh bài giảng phổ biến
-    </td></tr>
-  </table>
-</div>
+      </i>
+</p>
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr><td style="text-align: center;">
-      <img src="./images/ungdung.png" alt="Các ứng dụng hiện được sinh viên dùng để lưu ảnh bài giảng" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
+
+
+<p align="center">
+      <img src="./images/ungdung.png" alt="Các ứng dụng hiện được sinh viên dùng để lưu ảnh bài giảng" style="width:80%;"><br/>
+      <i align="center">
       Các ứng dụng hiện được sinh viên dùng để lưu ảnh bài giảng
-    </td></tr>
-  </table>
-</div>
+      </i>
+</p>
 
 ### Khó khăn khi ảnh để lẫn với ảnh khác
 
 - Nhiều sinh viên đánh giá mức độ khó khăn khi tìm lại ảnh ở mức 4–5/5.  
 - Việc tìm lại ảnh chụp bài giảng rất khó khăn, khiến sinh viên cảm thấy bất tiện.  
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr><td style="text-align: center;">
-      <img src="./images/khokhitim.png" alt="Mức độ khó khăn khi ảnh bài giảng để lẫn với ảnh khác" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
-      Mức độ khó khăn khi ảnh bài giảng để lẫn với ảnh khác
-    </td></tr>
-  </table>
-</div>
+
+<p align="center">
+      <img src="./images/khokhitim.png" alt="Mức độ khó khăn khi ảnh bài giảng để lẫn với ảnh khác" style="width:80%;"><br/>
+      <i align="center">
+     Mức độ khó khăn khi ảnh bài giảng để lẫn với ảnh khác
+      </i>
+</p>
 
 ### Thói quen phân loại ảnh
 
 - Khảo sát cho thấy sinh viên thường không phân loại ảnh bài giảng hoặc chỉ thỉnh thoảng phân loại.  
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr><td style="text-align: center;">
-      <img src="./images/cophanloai.png" alt="Tỷ lệ sinh viên có phân loại và không phân loại ảnh bài giảng" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
-      Tỷ lệ sinh viên có phân loại và không phân loại ảnh bài giảng
-    </td></tr>
-  </table>
-</div>
+
+<p align="center">
+      <img src="./images/cophanloai.png" alt="Tỷ lệ sinh viên có phân loại và không phân loại ảnh bài giảng" style="width:80%;"><br/>
+      <i align="center">
+       Tỷ lệ sinh viên có phân loại và không phân loại ảnh bài giảng
+      </i>
+</p>
 
 - Với sinh viên có phân loại bài giảng: thường tạo album/thư mục thủ công và quản lý thiếu hệ thống. Dù vậy sinh viên vẫn cảm thấy việc phân loại tốn nhiều thời gian và khó duy trì và khó tìm lại được ảnh khi cần.  
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr><td style="text-align: center;">
-      <img src="./images/tonthoigian.png" alt="Thời gian khi phân loại ảnh" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
-      Mức độ tốn kém thời gian khi phân loại ảnh
-    </td></tr>
-  </table>
-</div>
+<p align="center">
+      <img src="./images/tonthoigian.png" alt="Thời gian khi phân loại ảnh" style="width:80%;"><br/>
+      <i align="center">
+       Mức độ tốn kém thời gian khi phân loại ảnh
+      </i>
+</p>
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr><td style="text-align: center;">
-      <img src="./images/thaotac.png" alt="Thao tác phân loại ảnh" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
-      Mức độ khó khăn của thao tác phân loại ảnh
-    </td></tr>
-  </table>
-</div>
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr><td style="text-align: center;">
-      <img src="./images/kotimdc.png" alt="Việc không tìm được ảnh khi cần" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
-      Tỷ lệ sinh viên có thực hiện phân loại ảnh nhưng không tìm được ảnh khi cần
-    </td></tr>
-  </table>
-</div>
+<p align="center">
+      <img src="./images/thaotac.png" alt="Thao tác phân loại ảnh" style="width:80%;"><br/>
+      <i align="center">
+       Mức độ khó khăn của thao tác phân loại ảnh
+      </i>
+</p>
+
+<p align="center">
+      <img src="./images/kotimdc.png" alt="Việc không tìm được ảnh khi cần" style="width:80%;"><br/>
+      <i align="center">
+       Tỷ lệ sinh viên có thực hiện phân loại ảnh nhưng không tìm được ảnh khi cần
+      </i>
+</p>
 
 - Với sinh viên không phân loại bài giảng: sinh viên cảm thấy việc phân loại khá tốn thời gian và cũng không biết cách quản lý ảnh chụp hiệu quả.  
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr><td style="text-align: center;">
-      <img src="./images/lidoko.png" alt="Lý do sinh viên không phân loại ảnh bài giảng" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
-      Lý do sinh viên không phân loại ảnh bài giảng
-    </td></tr>
-  </table>
-</div>
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr><td style="text-align: center;">
+<p align="center">
+      <img src="./images/lidoko.png" alt="Lý do sinh viên không phân loại ảnh bài giảng" style="width:80%;"><br/>
+      <i align="center">
+       Lý do sinh viên không phân loại ảnh bài giảng
+      </i>
+</p>
+
+<p align="center">
       <img src="./images/tocdotimkiem.png" alt="Thời gian khi tìm lại ảnh" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
-      Mức độ tốn kém thời gian khi tìm lại ảnh bài giảng
-    </td></tr>
-  </table>
-</div>
+      <i align="center">
+       Mức độ tốn kém thời gian khi tìm lại ảnh bài giảng
+      </i>
+</p>
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr><td style="text-align: center;">
+<p align="center">
       <img src="./images/kotimdcb.png" alt="Việc không tìm được ảnh khi cần (2)" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
-      Tỷ lệ sinh viên không thực hiện phân loại ảnh không tìm được ảnh khi cần
-    </td></tr>
-  </table>
-</div>
+      <i align="center">
+        Tỷ lệ sinh viên không thực hiện phân loại ảnh không tìm được ảnh khi cần
+      </i>
+</p>
+<p align="center">
+      <img src="./images/kotimdc.png" alt="Việc không tìm được ảnh khi cần" style="width:80%;"><br/>
+      <i align="center">
+       Tỷ lệ sinh viên có thực hiện phân loại ảnh nhưng không tìm được ảnh khi cần
+      </i>
+</p>
 
 - Điểm chung: sinh viên đều gặp khó khăn khi phân loại ảnh và tìm lại ảnh.  
 
@@ -177,42 +147,25 @@ leading: 0.52em,
 
 - Đa số đánh giá mức cần thiết từ 4–5/5, cho thấy nhu cầu rất cao đối với ứng dụng hỗ trợ sinh viên phân loại ảnh chụp bài giảng.  
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr><td style="text-align: center;">
-      <img src="./images/canthiet.png" alt="Mức độ cần thiết của một ứng dụng phân loại ảnh theo đánh giá của sinh viên" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
-      Mức độ cần thiết của một ứng dụng phân loại ảnh theo đánh giá của sinh viên
-    </td></tr>
-  </table>
-</div>
+<p align="center"> 
+        <img src="./images/canthiet.png" alt="Mức độ cần thiết của một ứng dụng phân loại ảnh theo đánh giá của sinh viên" style="width:80%;"><br/> 
+        <i align="center"> Mức độ cần thiết của một ứng dụng phân loại ảnh theo đánh giá của sinh viên </i> 
+</p>
+
 
 - Tính năng mong muốn nhất: tự động phân loại theo lịch học, tìm kiếm theo môn/ngày học, và gợi ý môn học khi chụp ảnh.  
 
-<div style="display: flex; flex-direction: column; align-items: center;">
-  <table>
-    <tr><td style="text-align: center;">
-      <img src="./images/tinhnang.png" alt="Các tính năng được sinh viên mong muốn nhất" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
-      Các tính năng được sinh viên mong muốn nhất
-    </td></tr>
-  </table>
-</div>
+<p align="center"> 
+   <img src="./images/tinhnang.png" alt="Các tính năng được sinh viên mong muốn nhất" style="width:80%;"><br/> 
+    <i align="center"> Các tính năng được sinh viên mong muốn nhất </i> 
+</p>
 
 - Luồng sử dụng phù hợp nhất: Nhiều người ưa chuộng luồng “chụp ảnh → app tự động tạo thư mục & phân loại”, thể hiện rõ xu hướng ưu tiên sự tự động và tiện lợi.  
 
-<div align="center" style="display: flex; flex-direction: column;">
-  <table>
-    <tr><td style="text-align: center;">
-      <img src="./images/luong.png" alt="Luồng sử dụng ứng dụng mong muốn: chụp ảnh → app tự động phân loại" style="width:80%;">
-    </td></tr>
-    <tr><td style="text-align: center; font-style: italic;">
-      Luồng sử dụng ứng dụng mong muốn: chụp ảnh → app tự động phân loại
-    </td></tr>
-  </table>
-</div>
+<p align="center"> 
+    <img src="./images/luong.png" alt="Luồng sử dụng ứng dụng mong muốn: chụp ảnh → app tự động phân loại" style="width:80%;"><br/> 
+    <i align="center"> Luồng sử dụng ứng dụng mong muốn: chụp ảnh → app tự động phân loại </i> 
+</p>
 
 ## Rút ra insight & đánh giá giả định ban đầu
 
