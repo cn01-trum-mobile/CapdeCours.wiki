@@ -24,7 +24,7 @@ Do đó, nhóm quyết định kết thúc khảo sát để tập trung vào ph
 Khảo sát đã thu hút tổng cộng 103 người tham gia, trong đó phần lớn thuộc nhóm tuổi từ 18 đến 22 và đang là học sinh hoặc sinh viên. Đây chính là nhóm đối tượng có tần suất sử dụng điện thoại để chụp ảnh bài giảng cao nhất, thường xuyên ghi lại nội dung học tập từ bảng hoặc slide trong lớp. Cho thấy khảo sát của nhóm đã tiếp cận được đúng tệp người dùng mục tiêu giúp phản ánh rõ nhu cầu thực tế về việc lưu trữ và quản lý ảnh bài giảng trong môi trường học đường hiện nay.
 
 <p align ="center">
-<img width="714" height="348" alt="image" src="https://github.com/user-attachments/assets/7394e57f-0aee-420e-9ffe-3685590a5261" style="width:80%; /><br/>
+<img width="714" height="348" alt="image" src="https://github.com/user-attachments/assets/7394e57f-0aee-420e-9ffe-3685590a5261" style="width:80%;" /><br/>
       <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;"><br/>
       <i align="center">
        Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát
@@ -83,8 +83,7 @@ Tổng kết: Các biểu đồ cho thấy sinh viên thường xuyên sử dụ
 
 ### Thói quen phân loại ảnh
 
-- Khảo sát cho thấy sinh viên thường không phân loại ảnh bài giảng hoặc chỉ thỉnh thoảng phân loại.  
-
+- Biểu đồ cho thấy chỉ 3.9% người tham gia luôn thực hiện việc phân loại ảnh bài giảng, trong khi hơn 96% còn lại hoặc không phân loại, hoặc chỉ làm điều đó một cách không ổn định. Điều này phản ánh rõ ràng rằng việc phân loại ảnh học tập chưa phải là thói quen phổ biến, dù đây là yếu tố quan trọng để hỗ trợ việc học hiệu quả.  
 
 <p align="center">
       <img src="./images/cophanloai.png" alt="Tỷ lệ sinh viên có phân loại và không phân loại ảnh bài giảng" style="width:80%;"><br/>
@@ -95,13 +94,13 @@ Tổng kết: Các biểu đồ cho thấy sinh viên thường xuyên sử dụ
 
 - Với sinh viên có phân loại bài giảng: thường tạo album/thư mục thủ công và quản lý thiếu hệ thống. Dù vậy sinh viên vẫn cảm thấy việc phân loại tốn nhiều thời gian và khó duy trì và khó tìm lại được ảnh khi cần.  
 
+
 <p align="center">
       <img src="./images/tonthoigian.png" alt="Thời gian khi phân loại ảnh" style="width:80%;"><br/>
       <i align="center">
        Mức độ tốn kém thời gian khi phân loại ảnh
       </i>
 </p>
-
 
 <p align="center">
       <img src="./images/thaotac.png" alt="Thao tác phân loại ảnh" style="width:80%;"><br/>
@@ -151,12 +150,12 @@ Tổng kết: Các biểu đồ cho thấy sinh viên thường xuyên sử dụ
 
 ### Mức độ cần thiết của một ứng dụng hỗ trợ
 
-- Đa số đánh giá mức cần thiết từ 4–5/5, cho thấy nhu cầu rất cao đối với ứng dụng hỗ trợ sinh viên phân loại ảnh chụp bài giảng.  
 
 <p align="center"> 
         <img src="./images/canthiet.png" alt="Mức độ cần thiết của một ứng dụng phân loại ảnh theo đánh giá của sinh viên" style="width:80%;"><br/> 
         <i align="center"> Mức độ cần thiết của một ứng dụng phân loại ảnh theo đánh giá của sinh viên </i> 
 </p>
+
 
 
 - Tính năng mong muốn nhất: tự động phân loại theo lịch học, tìm kiếm theo môn/ngày học, và gợi ý môn học khi chụp ảnh.  
