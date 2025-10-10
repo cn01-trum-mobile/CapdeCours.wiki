@@ -18,24 +18,15 @@ leading: 0.52em,
 
 ## Phân tích dữ liệu khảo sát
 
-### Độ tuổi & nghề nghiệp của người tham gia khảo sát
-
-- Đa số thuộc nhóm 18–22 tuổi, chủ yếu là học sinh/sinh viên.  
-- Khảo sát đã tiếp cận đúng đối tượng mục tiêu.  
-
-<p align="center">
+## Đánh giá tổng quan kết quả khảo sát
+<p align ="center">
+<img width="714" height="348" alt="image" src="https://github.com/user-attachments/assets/7394e57f-0aee-420e-9ffe-3685590a5261" /><br/>
       <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;"><br/>
       <i align="center">
        Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát
       </i>
 </p>
-
-### Thói quen chụp & lưu trữ ảnh bài giảng
-
-- Sinh viên thường xuyên chụp ảnh bài giảng bằng điện thoại.  
-- Cách lưu trữ phổ biến: lưu trực tiếp trên điện thoại, gửi vào Zalo/Messenger, hoặc tải lên Drive.  
-- Việc lưu trữ chưa có hệ thống nên ảnh dễ lẫn với ảnh đời thường.  
-- Nhiều sinh viên không dùng ứng dụng chuyên biệt nào để quản lý ảnh bài giảng.  
+Khảo sát thu hút 103 người tham gia, phần lớn là học sinh, sinh viên trong độ tuổi 18–22. Đây là nhóm thường xuyên chụp ảnh bài giảng khi đi học, cho thấy khảo sát của nhóm đã tiếp cận đúng tệp đối tượng khảo sát.
 
 
 <p align="center">
@@ -45,6 +36,13 @@ leading: 0.52em,
       </i>
 </p>
 
+Kết quả cho thấy phần lớn sinh viên có thói quen chụp ảnh bài giảng khá thường xuyên. Cụ thể:
+
+- 73% sinh viên thực hiện hành vi này đều đặn mỗi tuần.
+- Chỉ có khoảng 15% sinh viên ít khi chụp ảnh.
+- Điều này phản ánh rằng việc sử dụng điện thoại để ghi lại nội dung học tập đã trở thành một phần quen thuộc trong quá trình học, đặc biệt với các môn học có slide hoặc bảng nhiều chữ.
+-> Đây là một hành vi phổ biến, có tính lặp lại cao, và là cơ sở vững chắc để phát triển công cụ hỗ trợ lưu trữ và phân loại ảnh bài giảng.
+
 
 <p align="center">
       <img src="./images/luutruanh.png" alt="Các cách lưu trữ ảnh bài giảng phổ biến" style="width:80%;"><br/>
@@ -53,20 +51,12 @@ leading: 0.52em,
       </i>
 </p>
 
+Biểu đồ cho thấy xu hướng lưu trữ ảnh của sinh viên:
 
-
-<p align="center">
-      <img src="./images/ungdung.png" alt="Các ứng dụng hiện được sinh viên dùng để lưu ảnh bài giảng" style="width:80%;"><br/>
-      <i align="center">
-      Các ứng dụng hiện được sinh viên dùng để lưu ảnh bài giảng
-      </i>
-</p>
-
-### Khó khăn khi ảnh để lẫn với ảnh khác
-
-- Nhiều sinh viên đánh giá mức độ khó khăn khi tìm lại ảnh ở mức 4–5/5.  
-- Việc tìm lại ảnh chụp bài giảng rất khó khăn, khiến sinh viên cảm thấy bất tiện.  
-
+- Gần như tất cả người tham gia (92.2%) lưu ảnh trực tiếp trên điện thoại.
+- Gần một nửa (46.6%) chia sẻ ảnh qua các ứng dụng nhắn tin như Zalo hoặc Messenger.
+- Các phương pháp lưu trữ có tổ chức hơn như Google Drive (14.6%) hay máy tính (10.7%) ít được sử dụng.
+-> Điều này cho thấy việc lưu trữ ảnh bài giảng của sinh viên không có hệ thống, bị phân tán khiến việc tìm lại ảnh sau này trở nên khó khăn.
 
 <p align="center">
       <img src="./images/khokhitim.png" alt="Mức độ khó khăn khi ảnh bài giảng để lẫn với ảnh khác" style="width:80%;"><br/>
@@ -74,6 +64,16 @@ leading: 0.52em,
      Mức độ khó khăn khi ảnh bài giảng để lẫn với ảnh khác
       </i>
 </p>
+
+Biểu đồ cho thấy phần lớn người dùng gặp khó khăn khi ảnh bài giảng bị trộn lẫn với ảnh cá nhân:
+
+- Gần 76% chọn mức độ khó từ trung bình đến cao (mức 4 và 5).
+- Chỉ khoảng 10% cho rằng việc này không gây trở ngại.
+- Điều này phản ánh rõ ràng rằng việc lưu ảnh không phân loại ảnh học tập gây ảnh hưởng đến khả năng tìm kiếm và sử dụng lại.
+
+
+Tổng kết: Các biểu đồ cho thấy sinh viên thường xuyên sử dụng điện thoại để chụp ảnh bài giảng và chủ yếu lưu trữ trên điện thoại hoặc gửi qua ứng dụng nhắn tin. Tuy nhiên, phần lớn không phân loại ảnh rõ ràng, dẫn đến khó khăn trong việc tìm kiếm khi ảnh học tập bị lẫn với ảnh cá nhân. Đây là cơ hội rõ ràng để phát triển một ứng dụng hỗ trợ thông minh, giúp người dùng tiết kiệm thời gian và quản lý tài liệu học tập tốt hơn.
+
 
 ### Thói quen phân loại ảnh
 
