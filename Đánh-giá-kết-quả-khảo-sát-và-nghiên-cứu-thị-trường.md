@@ -24,7 +24,7 @@ Do đó, nhóm quyết định kết thúc khảo sát để tập trung vào ph
 Khảo sát đã thu hút tổng cộng 103 người tham gia, trong đó phần lớn thuộc nhóm tuổi từ 18 đến 22 và đang là học sinh hoặc sinh viên. Đây chính là nhóm đối tượng có tần suất sử dụng điện thoại để chụp ảnh bài giảng cao nhất, thường xuyên ghi lại nội dung học tập từ bảng hoặc slide trong lớp. Cho thấy khảo sát của nhóm đã tiếp cận được đúng tệp người dùng mục tiêu giúp phản ánh rõ nhu cầu thực tế về việc lưu trữ và quản lý ảnh bài giảng trong môi trường học đường hiện nay.
 
 <p align ="center">
-<img width="714" height="348" alt="image" src="https://github.com/user-attachments/assets/7394e57f-0aee-420e-9ffe-3685590a5261" style="width:80%;"><br/>
+<img width="714" height="348" alt="image" src="https://github.com/user-attachments/assets/7394e57f-0aee-420e-9ffe-3685590a5261" style="width:50%;"><br/>
       <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;"><br/>
       <i align="center">
        Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát
