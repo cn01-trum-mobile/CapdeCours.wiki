@@ -12,22 +12,28 @@ leading: 0.52em,
 
 ## Thời điểm kết thúc khảo sát
 
--   Ngày kết thúc khảo sát: 20/09/2025
--   Số lượng phản hồi hợp lệ: 103 phản hồi
--   Mục tiêu ban đầu: Khảo sát được thiết kế với mục tiêu thu thập 100 phản hồi, trong đó ít nhất 80% đến từ nhóm đối tượng chính là học sinh, sinh viên. Kết quả thực tế cho thấy nhóm đã đạt được mục tiêu này.
+Trong quá trình triển khai khảo sát về nhu cầu phân loại ảnh bài giảng, nhóm đã đặt ra mục tiêu ban đầu là thu thập ít nhất 100 phản hồi hợp lệ, trong đó phần lớn đến từ nhóm học sinh, sinh viên — đối tượng chính của đề tài. Để đảm bảo tính đại diện, khảo sát được duy trì trong một khoảng thời gian đủ dài nhằm tiếp cận đa dạng người dùng.
+
+Đến ngày 20/09/2025, số lượng phản hồi đã đạt 103, vượt nhẹ so với ngưỡng kỳ vọng. Quan sát dữ liệu cho thấy hơn 80% phản hồi đến từ nhóm sinh viên trong độ tuổi 18–22, đúng với định hướng ban đầu. Tại thời điểm này, nhóm nhận thấy xu hướng trả lời đã ổn định, các phản hồi mới không còn tạo ra sự khác biệt đáng kể về mặt nội dung.
+
+Do đó, nhóm quyết định kết thúc khảo sát để tập trung vào phân tích dữ liệu. Việc đóng khảo sát đúng lúc giúp tiết kiệm nguồn lực và đảm bảo chất lượng thông tin đầu vào cho giai đoạn phát triển tiếp theo của đề tài.
 
 ## Phân tích dữ liệu khảo sát
 
-## Đánh giá tổng quan kết quả khảo sát
+### Đánh giá tổng quan kết quả khảo sát
+Khảo sát đã thu hút tổng cộng 103 người tham gia, trong đó phần lớn thuộc nhóm tuổi từ 18 đến 22 và đang là học sinh hoặc sinh viên. Đây chính là nhóm đối tượng có tần suất sử dụng điện thoại để chụp ảnh bài giảng cao nhất, thường xuyên ghi lại nội dung học tập từ bảng hoặc slide trong lớp. Cho thấy khảo sát của nhóm đã tiếp cận được đúng tệp người dùng mục tiêu giúp phản ánh rõ nhu cầu thực tế về việc lưu trữ và quản lý ảnh bài giảng trong môi trường học đường hiện nay.
+
 <p align ="center">
-<img width="714" height="348" alt="image" src="https://github.com/user-attachments/assets/7394e57f-0aee-420e-9ffe-3685590a5261" /><br/>
+<img width="714" height="348" alt="image" src="https://github.com/user-attachments/assets/7394e57f-0aee-420e-9ffe-3685590a5261" style="width:80%; /><br/>
       <img src="./images/thanhphankhaosat.png" alt="Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát" style="width:80%;"><br/>
       <i align="center">
        Cơ cấu độ tuổi và nghề nghiệp của người tham gia khảo sát
       </i>
 </p>
-Khảo sát thu hút 103 người tham gia, phần lớn là học sinh, sinh viên trong độ tuổi 18–22. Đây là nhóm thường xuyên chụp ảnh bài giảng khi đi học, cho thấy khảo sát của nhóm đã tiếp cận đúng tệp đối tượng khảo sát.
 
+Sự tập trung vào nhóm sinh viên cũng cho thấy hướng đi của khảo sát là hợp lý, bởi đây là đối tượng có thói quen học tập linh hoạt, thường xuyên sử dụng công nghệ để hỗ trợ việc ghi nhớ và ôn tập. Nhờ đó, các kết quả thu được mang tính ứng dụng cao, giúp nhóm nghiên cứu có cơ sở vững chắc để phát triển giải pháp phù hợp với hành vi và thói quen của người dùng thực tế.
+
+### Thực trạng chụp ảnh bài giảng của sinh viên hiện nay
 
 <p align="center">
       <img src="./images/tansuat.png" alt="Tần suất chụp ảnh bài giảng của sinh viên" style="width:80%;"><br/>
@@ -183,13 +189,15 @@ Tổng kết: Các biểu đồ cho thấy sinh viên thường xuyên sử dụ
 
 ## Tự đánh giá quá trình khảo sát
 
--   Mức độ đạt mục tiêu: Khảo sát đã đạt mục tiêu đề ra, đồng thời đảm bảo tỷ lệ học sinh/sinh viên tham gia là 80%.
+- Mức độ đạt mục tiêu:
+  Nhóm đặt ra mục tiêu ban đầu là thu thập ít nhất 100 phản hồi hợp lệ, tập trung vào đối tượng học sinh, sinh viên. Sau một thời gian triển khai, khảo sát đã kết thúc với 103 phản hồi, trong đó phần lớn đến từ đúng nhóm người dùng mục tiêu. Đây là kết quả tích cực, cho thấy khảo sát đã đạt được cả về số lượng lẫn chất lượng.
 
--   Khó khăn gặp phải: Khảo sát chưa tiếp cận hết các nhóm sinh viên ở nhiều ngành, nhiều trường khác nhau.
+- Khó khăn gặp phải:
+  Việc tiếp cận tệp sinh viên không hề dễ dàng như kỳ vọng. Trong giai đoạn đầu, tốc độ tăng phản hồi khá chậm, khiến nhóm phải chủ động kêu gọi thêm từ bạn bè, các nhóm học tập và cộng đồng sinh viên để lan truyền khảo sát. Để đạt được mốc 100 phản hồi, nhóm đã phải kiên trì duy trì khảo sát trong nhiều ngày và liên tục theo dõi tiến độ.
 
--   Bài học rút ra:
+- Bài học rút ra:
+  Việc xác định rõ đối tượng khảo sát ngay từ đầu là rất quan trọng, nhưng để tiếp cận hiệu quả thì cần có chiến lược truyền thông phù hợp. Nhóm nhận ra rằng không nên quá kỳ vọng vào việc phản hồi sẽ đến nhanh chóng, mà cần chuẩn bị sẵn các kênh lan tỏa, cộng tác viên hỗ trợ và thời gian đủ dài để đảm bảo dữ liệu thu về có giá trị. Ngoài ra, việc theo dõi tiến độ thường xuyên giúp nhóm điều chỉnh kịp thời và không bị động trong quá trình triển khai.
 
--   Lựa chọn kênh triển khai hiệu quả hơn (nhóm Facebook trường/lớp, email, Zalo nhóm học tập).
 
 # Nghiên cứu các giải pháp đã có
 
