@@ -427,6 +427,7 @@ Ngoài trải nghiệm cá nhân, nhóm còn tham khảo nhận xét trên App S
     </td>
   </tr>
 </table>
+
 ### Mô tả & Nhận xét
 - Có thể tạo note, đính kèm ảnh, và liên kết với Google Calendar.  
 - Tìm kiếm ảnh nhanh, ổn định, phù hợp người dùng học tập.  
