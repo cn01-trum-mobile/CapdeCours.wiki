@@ -40,7 +40,7 @@ Cho phép người dùng chụp ảnh, hệ thống phân loại ảnh theo lị
 4. Ứng dụng hiển thị **màn hình xem lại ảnh vừa chụp**, cho phép người dùng:  
    - Nhấn **"OK"** để xác nhận lưu ảnh.  
    - Nhấn **"Chụp lại"** để hủy ảnh và quay lại màn hình chụp.  
-5. Nếu người dùng chọn **"OK"**, hệ thống gọi **module phân loại** để nhận diện nội dung ảnh.  
+5. Nếu người dùng chọn **"OK"**, hệ thống gọi **module phân loại** để phân loại ảnh.  
 6. Dựa trên **thời gian và môn học trong lịch**, ảnh được **đặt tên và lưu vào đúng thư mục trong thư viện (gallery)**.  
 7. Sau khi lưu xong, người dùng được chuyển về **màn hình chụp ảnh** để tiếp tục chụp ảnh khác.
 
