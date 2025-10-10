@@ -479,6 +479,6 @@ Ngoài trải nghiệm cá nhân, nhóm còn tham khảo nhận xét trên App S
 
 ## Hướng phát triển cho ứng dụng nhóm đề xuất
 1. **Tự động phân loại ảnh bài giảng** theo lịch học và môn học, giảm thao tác thủ công.  
-3. **Hỗ trợ tìm kiếm ảnh nhanh** theo môn, thời gian hoặc vị trí chụp.  
-4. **Đặt tên ảnh tự động** theo định dạng chuẩn để dễ lưu trữ.  
-5. **Chạy offline, đồng bộ dữ liệu khi có mạng**, đảm bảo tiện lợi cho sinh viên.  
+2. **Hỗ trợ tìm kiếm ảnh nhanh** theo môn, thời gian hoặc vị trí chụp.  
+3. **Đặt tên ảnh tự động** theo định dạng chuẩn để dễ lưu trữ.  
+4. **Chạy offline, đồng bộ dữ liệu khi có mạng**, đảm bảo tiện lợi cho sinh viên.  
