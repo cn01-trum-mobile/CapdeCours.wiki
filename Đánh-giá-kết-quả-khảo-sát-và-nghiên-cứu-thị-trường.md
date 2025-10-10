@@ -156,7 +156,14 @@ Tổng kết: Các biểu đồ cho thấy sinh viên thường xuyên sử dụ
         <i align="center"> Mức độ cần thiết của một ứng dụng phân loại ảnh theo đánh giá của sinh viên </i> 
 </p>
 
+Biểu đồ cho thấy mức độ cần thiết của sinh viên đối với một ứng dụng hỗ trợ phân loại ảnh bài giảng khá là cao:
 
+- Có đến 69.9% sinh viên cảm thấy ứng dụng hỗ trợ phân loại ảnh bài giảng là rất cần thiết.
+- 26.2% sinh viên cũng nhận thấy giá trị của ứng dụng, dù chưa ở mức cấp thiết.
+
+Kết quả này phản ánh rõ ràng rằng đa số người dùng đang gặp khó khăn trong việc quản lý ảnh bài giảng và mong muốn có một công cụ hỗ trợ hiệu quả. Đây là một tín hiệu tích cực, cho thấy tiềm năng phát triển ứng dụng là rất lớn và phù hợp với nhu cầu thực tế của người học.
+
+### Mong muốn của người dùng với ứng dụng phân loại ảnh bài giảng
 
 - Tính năng mong muốn nhất: tự động phân loại theo lịch học, tìm kiếm theo môn/ngày học, và gợi ý môn học khi chụp ảnh.  
 
