@@ -283,8 +283,6 @@ Ngoài trải nghiệm cá nhân, nhóm còn tham khảo nhận xét trên App S
 - Tuy nhiên, **không có chức năng phân loại tự động** hay gợi ý thư mục.  
 - Mỗi ảnh cần **đặt tên và lưu thủ công**, dễ gây bất tiện khi số lượng ảnh tăng.  
 
----
-
 ## 2. Google Photos
 
 ### Lý do chọn giải pháp
@@ -319,8 +317,6 @@ Ngoài trải nghiệm cá nhân, nhóm còn tham khảo nhận xét trên App S
 - Phân loại ảnh theo **thời gian và vị trí chụp**.  
 - Có thể **tạo album thủ công**, nhưng không gắn với lịch học hay môn học.  
 - Không hỗ trợ tự động thêm ảnh tải về, và không thể gợi ý thư mục học tập.  
-
----
 
 ## 3. CamScanner
 
@@ -357,8 +353,6 @@ Ngoài trải nghiệm cá nhân, nhóm còn tham khảo nhận xét trên App S
 - Tuy nhiên, việc **phân loại hoàn toàn thủ công**, không có nhận diện tự động.  
 - Có nhiều quảng cáo, ảnh hưởng trải nghiệm người dùng.  
 
----
-
 ## 4. Notion
 
 ### Lý do chọn giải pháp
@@ -394,8 +388,6 @@ Ngoài trải nghiệm cá nhân, nhóm còn tham khảo nhận xét trên App S
 - Cho phép tìm kiếm bằng AI và đồng bộ đám mây.  
 - Tuy nhiên, thao tác **chụp → lưu → phân loại** mất nhiều bước, tốc độ chậm.  
 - Không có tính năng tự động gợi ý hoặc phân loại ảnh.  
-
----
 
 ## 5. Evernote
 
@@ -434,7 +426,6 @@ Ngoài trải nghiệm cá nhân, nhóm còn tham khảo nhận xét trên App S
 - Tuy nhiên, vẫn **phải tự đặt tên và phân loại ảnh thủ công**, không có gợi ý tự động.  
 - App chứa quảng cáo và giới hạn tính năng ở bản miễn phí.  
 
----
 ## Báo cáo nghiên cứu thị trường
 
 | Ứng dụng          | Tích hợp lịch | Tạo album | Tự động gán ảnh vào album | Đặt tên ảnh tự động | Xử lý “ảnh lang thang” | Thêm ảnh ngoài app | Chạy offline | Số thao tác chụp & lưu | Thời gian thao tác (giây) | Tốc độ truy xuất (giây) | Độ ổn định (crash) |
