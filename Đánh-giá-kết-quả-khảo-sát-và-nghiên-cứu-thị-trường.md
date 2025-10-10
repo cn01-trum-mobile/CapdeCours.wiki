@@ -458,7 +458,7 @@ Ngoài trải nghiệm cá nhân, nhóm còn tham khảo nhận xét trên App S
 | **Tốc độ truy xuất (giây)**   | ~7      | ~6            | ~8         | ~7     | ~8       |
 | **Độ ổn định (crash)**        | 0       | 0             | 0          | 0      | 0        | -->
 
-### Nhận xét và kết luận
+# Nhận xét và kết luận
 ## Điểm mạnh của các giải pháp hiện tại
 - Các ứng dụng như **MS Lens** và **CamScanner** có khả năng chụp ảnh nhanh, rõ nét.  
 - **Google Photos** hỗ trợ sắp xếp ảnh theo thời gian, giúp quản lý cơ bản thuận tiện hơn.  
