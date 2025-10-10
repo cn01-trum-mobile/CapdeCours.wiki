@@ -195,7 +195,7 @@ leading: 0.52em,
 
 ## Xác định mục tiêu nghiên cứu
 
-Sau khi thu thập và phân tích kết quả khảo sát, nhóm đã xác định rõ ràng rằng sinh viên thường xuyên gặp khó khăn trong việc quản lý và tìm kiếm lại ảnh bài giảng. Tuy nhiên, để khẳng định sự cần thiết của một giải pháp mới, bước tiếp theo là nghiên cứu xem các công cụ, ứng dụng hiện có đã giải quyết nhu cầu này đến đâu.
+Sau khi thu thập và phân tích kết quả khảo sát, nhóm đã xác định rõ ràng rằng sinh viên thường xuyên gặp khó khăn trong việc quản lý và tìm kiếm lại ảnh bài giảng. Tuy nhiên, để khẳng định sự cần thiết của một giải pháp mới, bước tiếp theo là nghiên cứu xem các công cụ, ứng dụng hiện có đã giải quyết nhu cầu này đến đâu. Mục tiêu nghiên cứu thị trường là kiểm chứng giả định rằng sinh viên thường gặp bất tiện khi tìm lại ảnh học tập, từ đó đánh giá mức độ cần thiết của một ứng dụng tự động hỗ trợ quản lý ảnh bài giảng.
 
 Mục tiêu nghiên cứu tập trung vào ba khía cạnh chính:
 
@@ -248,10 +248,13 @@ _Quy trình trải nghiệm:_
 
 Ngoài trải nghiệm cá nhân, nhóm còn tham khảo nhận xét trên App Store/CH Play để tránh ý kiến cá nhân thiên vị.
 
-_Nhận xét thực tế từng ứng dụng:_
+## 1. Microsoft Lens
 
--   _Microsoft Lens_: Chụp bảng rất nét và nhanh nhưng hoàn toàn không có phân loại tự động. Mỗi ảnh phải tự đặt tên và đưa vào thư mục thủ công.
+### Lý do chọn giải pháp
+- Ứng dụng chụp bảng phổ biến, hỗ trợ scan tài liệu và chỉnh ảnh nhanh.  
+- Được chọn vì phù hợp với thói quen chụp ảnh bài giảng của sinh viên.
 
+### Minh chứng
 <table align="center">
   <tr>
     <td align="center" width="50%">
@@ -275,7 +278,20 @@ _Nhận xét thực tế từng ứng dụng:_
   </tr>
 </table>
 
--   _Google Photos_: Tương tự Microsoft Lens nhưng phân loại rõ ràng hơn theo thời gian/địa điểm. Tuy nhiên không có tính năng tự động tạo album theo lịch học, và không thể thêm ảnh tải từ ngoài về.
+### Mô tả & Nhận xét
+- Giao diện rõ ràng, tốc độ chụp nhanh, cho ảnh chất lượng cao.  
+- Tuy nhiên, **không có chức năng phân loại tự động** hay gợi ý thư mục.  
+- Mỗi ảnh cần **đặt tên và lưu thủ công**, dễ gây bất tiện khi số lượng ảnh tăng.  
+
+---
+
+## 2. Google Photos
+
+### Lý do chọn giải pháp
+- Là công cụ lưu trữ ảnh phổ biến nhất hiện nay.  
+- Có khả năng nhận diện khuôn mặt, thời gian, địa điểm nên được chọn để kiểm tra mức độ tự động hóa phân loại ảnh.
+
+### Minh chứng
 <table align="center">
   <tr>
     <td align="center" width="50%">
@@ -299,7 +315,20 @@ _Nhận xét thực tế từng ứng dụng:_
   </tr>
 </table>
 
--   _CamScanner_: Scan tài liệu, chỉnh ảnh tốt, cho phép sắp xếp theo folder nhưng vẫn cần thao tác thủ công, nhiều quảng cáo.
+### Mô tả & Nhận xét
+- Phân loại ảnh theo **thời gian và vị trí chụp**.  
+- Có thể **tạo album thủ công**, nhưng không gắn với lịch học hay môn học.  
+- Không hỗ trợ tự động thêm ảnh tải về, và không thể gợi ý thư mục học tập.  
+
+---
+
+## 3. CamScanner
+
+### Lý do chọn giải pháp
+- Ứng dụng quen thuộc để scan tài liệu và tối ưu hình ảnh.  
+- Được chọn để đánh giá khả năng chỉnh ảnh, sắp xếp tài liệu học tập và quản lý folder.
+
+### Minh chứng
 <table align="center">
   <tr>
     <td align="center" width="50%">
@@ -323,8 +352,20 @@ _Nhận xét thực tế từng ứng dụng:_
   </tr>
 </table>
 
--   _Notion_: Có thể tạo từng page cho mỗi môn, chụp và import ảnh ngoài, đặt tên linh hoạt. Nhưng quy trình chụp lưu chậm và vẫn phải làm thủ công.
+### Mô tả & Nhận xét
+- Cho phép **tạo folder riêng cho từng nhóm tài liệu**, hỗ trợ scan nhanh và làm rõ chữ.  
+- Tuy nhiên, việc **phân loại hoàn toàn thủ công**, không có nhận diện tự động.  
+- Có nhiều quảng cáo, ảnh hưởng trải nghiệm người dùng.  
 
+---
+
+## 4. Notion
+
+### Lý do chọn giải pháp
+- Ứng dụng ghi chú nổi tiếng, hỗ trợ đa dạng kiểu dữ liệu.  
+- Được chọn vì có thể thử nghiệm việc **gắn ảnh bài giảng vào từng môn học (page)**.
+
+### Minh chứng
 <table align="center">
   <tr>
     <td align="center" width="50%">
@@ -348,7 +389,21 @@ _Nhận xét thực tế từng ứng dụng:_
   </tr>
 </table>
 
--   _Evernote_: Hỗ trợ ghi chú kèm ảnh, tìm kiếm khá tốt, có thể liên kết với Google calendar, song vẫn không tự động gắn ảnh vào thời gian biểu tương ứng và vẫn phải tự đặt tên ảnh, ngoài ra nhiều quảng cáo.
+### Mô tả & Nhận xét
+- Có thể tạo trang riêng cho từng môn và chèn ảnh vào note.  
+- Cho phép tìm kiếm bằng AI và đồng bộ đám mây.  
+- Tuy nhiên, thao tác **chụp → lưu → phân loại** mất nhiều bước, tốc độ chậm.  
+- Không có tính năng tự động gợi ý hoặc phân loại ảnh.  
+
+---
+
+## 5. Evernote
+
+### Lý do chọn giải pháp
+- Ứng dụng quản lý ghi chú chuyên nghiệp, có tích hợp lịch và khả năng tìm kiếm mạnh.  
+- Được chọn vì là giải pháp gần nhất với nhu cầu “ghi chú + ảnh bài giảng + lịch học”.
+
+### Minh chứng
 
 <table align="center">
   <tr>
@@ -372,7 +427,13 @@ _Nhận xét thực tế từng ứng dụng:_
     </td>
   </tr>
 </table>
+### Mô tả & Nhận xét
+- Có thể tạo note, đính kèm ảnh, và liên kết với Google Calendar.  
+- Tìm kiếm ảnh nhanh, ổn định, phù hợp người dùng học tập.  
+- Tuy nhiên, vẫn **phải tự đặt tên và phân loại ảnh thủ công**, không có gợi ý tự động.  
+- App chứa quảng cáo và giới hạn tính năng ở bản miễn phí.  
 
+---
 ## Báo cáo nghiên cứu thị trường
 
 | Ứng dụng          | Tích hợp lịch | Tạo album | Tự động gán ảnh vào album | Đặt tên ảnh tự động | Xử lý “ảnh lang thang” | Thêm ảnh ngoài app | Chạy offline | Số thao tác chụp & lưu | Thời gian thao tác (giây) | Tốc độ truy xuất (giây) | Độ ổn định (crash) |
@@ -398,14 +459,21 @@ _Nhận xét thực tế từng ứng dụng:_
 | **Độ ổn định (crash)**        | 0       | 0             | 0          | 0      | 0        | -->
 
 ### Nhận xét và kết luận
-_**Nhận xét:**_
--   Tất cả ứng dụng đều không tự động tạo album theo buổi học và phân loại ảnh. Hầu hết ứng dụng không hỗ trợ đồng bộ thời khóa biểu, nếu có đồng bộ thì cũng phải tự phân loại, gắn ảnh thủ công. Nên khả năng nhắc nhở và xử lý “ảnh lang thang” (ảnh ngoài lịch) cũng không có.
--   Việc đặt tên ảnh tự động theo cấu trúc _Môn_Buổi_Thời gian_ hay cấu trúc mong muốn không có.
+## Điểm mạnh của các giải pháp hiện tại
+- Các ứng dụng như **MS Lens** và **CamScanner** có khả năng chụp ảnh nhanh, rõ nét.  
+- **Google Photos** hỗ trợ sắp xếp ảnh theo thời gian, giúp quản lý cơ bản thuận tiện hơn.  
+- **Notion** và **Evernote** có khả năng kết hợp ghi chú và hình ảnh, hỗ trợ người dùng học tập.  
+- Một số ứng dụng hoạt động ổn định, cho phép sử dụng offline.  
 
-_**Kết luận:**_ Các giải pháp hiện tại chỉ giải quyết một phần nhu cầu mong muốn của người dùng (chụp nhanh, tìm kiếm theo từ khóa) nhưng _không đáp ứng được mong đợi từ insight khảo sát_:
+## Hạn chế và khoảng trống chưa được giải quyết
+- Không ứng dụng nào hỗ trợ **tự động phân loại ảnh bài giảng theo lịch học hoặc môn học**.  
+- **Không có khả năng đặt tên ảnh tự động** theo cấu trúc dễ tìm kiếm.  
+- **Thiếu chức năng phát hiện ảnh học tập mới chụp** (“ảnh lang thang”).  
+- Một số app có quảng cáo, thao tác chậm hoặc phải thực hiện quá nhiều bước thủ công.  
 
-=> giảm gánh nặng phân loại thủ công và tìm lại ảnh bài giảng theo lịch học.
-
-Điều này chứng minh tính cần thiết của đề tài nhóm:
-
-=> Cần thiết một ứng dụng chuyên biệt cho sinh viên, _tự động chụp và phân loại ảnh bài giảng theo thời khóa biểu_.
+## Hướng phát triển cho ứng dụng nhóm đề xuất
+1. **Tự động phân loại ảnh bài giảng** theo lịch học và môn học, giảm thao tác thủ công.  
+2. **Gợi ý thông minh** khi chụp ảnh mới: phát hiện ảnh thuộc buổi học nào.  
+3. **Hỗ trợ tìm kiếm ảnh nhanh** theo môn, thời gian hoặc vị trí chụp.  
+4. **Đặt tên ảnh tự động** theo định dạng chuẩn để dễ lưu trữ.  
+5. **Chạy offline, đồng bộ dữ liệu khi có mạng**, đảm bảo tiện lợi cho sinh viên.  
