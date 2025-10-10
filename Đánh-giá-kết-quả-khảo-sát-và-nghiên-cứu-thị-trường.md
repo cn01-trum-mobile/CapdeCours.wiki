@@ -475,7 +475,7 @@ Ngoài trải nghiệm cá nhân, nhóm còn tham khảo nhận xét trên App S
 - Không ứng dụng nào hỗ trợ **tự động phân loại ảnh bài giảng theo lịch học hoặc môn học**.  
 - **Không có khả năng đặt tên ảnh tự động** theo cấu trúc dễ tìm kiếm.  
 - **Thiếu chức năng phát hiện ảnh học tập mới chụp** (“ảnh lang thang”).  
-- Một số app có quảng cáo, thao tác chậm hoặc phải thực hiện quá nhiều bước thủ công.  
+- Các app có thao tác chậm hoặc phải thực hiện quá nhiều bước thủ công.  
 
 ## Hướng phát triển cho ứng dụng nhóm đề xuất
 1. **Tự động phân loại ảnh bài giảng** theo lịch học và môn học, giảm thao tác thủ công.  
