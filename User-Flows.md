@@ -181,6 +181,38 @@ flowchart LR
     * Nếu đã cấp quyền Google Calendar: Sự kiện được **đồng bộ tự động** lên Google Calendar.
 7. Sau khi lưu thành công, người dùng được chuyển về **màn hình Lịch (Schedule)**, và sự kiện mới được hiển thị.
 
+**Sơ đồ userflow:**
+```mermaid
+flowchart LR
+    %% ========== LUỒNG THÊM LỊCH ==========
+    Start([Màn hình Lịch]) --> A{Nhấn nút<br/>+ Thêm Lịch}
+    
+    A --> B[Màn hình form<br/>nhập thông tin]
+    B --> C[Nhập đầy đủ:<br/>• Tên sự kiện<br/>• Thời gian<br/>• Lặp lại<br/>• Địa điểm<br/>• Mô tả]
+    
+    C --> D{Nhấn<br/>Lưu}
+    D --> E[Lưu vào<br/>database nội bộ]
+    
+    E --> F{Đã cấp quyền<br/>Google Calendar?}
+    F -- Không --> G[Thông báo<br/>thành công]
+    F -- Có --> H[Đồng bộ với<br/>Google Calendar]
+    H --> G
+    
+    G --> Success([Quay lại<br/>Màn hình Lịch])
+
+    %% ========== STYLING PASTEL ==========
+    classDef start fill:#FFF8E1,stroke:#FFD54F,stroke-width:2px,color:#FF8F00
+    classDef process fill:#E0F7FA,stroke:#4DD0E1,stroke-width:2px,color:#00838F
+    classDef decision fill:#F3E5F5,stroke:#BA68C8,stroke-width:2px,color:#7B1FA2
+    classDef success fill:#E8F5E8,stroke:#A5D6A7,stroke-width:2px,color:#388E3C
+    classDef sync fill:#E8EAF6,stroke:#7986CB,stroke-width:2px,color:#3949AB
+    
+    class Start,Success success
+    class B,C,E,G process
+    class A,D,F decision
+    class H sync
+```
+
 ---
 
 ## 5. Luồng Chỉnh sửa Chi tiết Ảnh 📝
@@ -199,6 +231,7 @@ flowchart LR
     * *Lưu ý:* Nếu chọn **"Tạo thư mục mới"**, người dùng nhập tên thư mục và nhấn **"Xong"**.
 5. Hệ thống cập nhật thông tin cho ảnh trong cơ sở dữ liệu.
 6. Người dùng được chuyển về **màn hình Chi tiết Ảnh**, với các thông tin đã được cập nhật.
+
 **Sơ đồ userflow:**
 ```mermaid
 flowchart LR
