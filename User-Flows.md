@@ -1,68 +1,9 @@
 # 📱 User Flows - Ứng dụng Quản lý Ghi chú & Lịch học
 
-Đây là tổng hợp 5 luồng người dùng chính trong ứng dụng, được thiết kế để tối ưu hóa quy trình học tập và ghi chú.
-
-## Mục lục
-1. [Đăng nhập 🌐](#1-đăng-nhập-)
-2. [Chụp ảnh & Phân loại 📸](#2-luồng-chụp-ảnh--phân-loại-)
-3. [Tìm kiếm & Xem lại ảnh 🗂️](#3-luồng-tìm-kiếm--xem-lại-ảnh-️)
-4. [Thêm Lịch 📅](#4-luồng-thêm-lịch-)
-5. [Chỉnh sửa Chi tiết Ảnh 📝](#5-luồng-chỉnh-sửa-chi-tiết-ảnh-metadata-)
-
+Đây là tổng hợp 4 luồng người dùng chính trong ứng dụng, được thiết kế để tối ưu hóa quy trình học tập và ghi chú.
 ---
 
-## 1. Đăng nhập 🌐
-
-**Mục tiêu:** Cho phép người dùng đăng nhập bằng tài khoản Google để đồng bộ dữ liệu và cấp quyền truy cập Google Calendar.
-
-**Luồng chi tiết:**
-
-1. Nếu chưa thực hiện đăng nhập, người dùng được chuyển đến **màn hình đăng nhập**.
-2. Người dùng ấn vào nút **"Đăng nhập"**.
-3. Hệ thống chuyển hướng đến trang **Google OAuth**.
-4. Người dùng đăng nhập tài khoản Google của mình.
-5. Google hiển thị hộp thoại **xin cấp quyền truy cập Calendar**.
-6. Người dùng chọn **"Đồng ý" (Grant access)** hoặc **"Từ chối"**.
-    * **Đồng ý**: Hệ thống nhận token truy cập và lưu thông tin đăng nhập.
-    * **Từ chối**: Hệ thống thông báo lỗi và quay lại màn hình đăng nhập.
-7. Sau khi đăng nhập thành công, người dùng được chuyển đến **màn hình chính**.
-
-**Sơ đồ userflow:**
-```mermaid
-flowchart LR
-    %% ========== LUỒNG ĐĂNG NHẬP ==========
-    Start([Bắt đầu ứng dụng]) --> A[Màn hình Đăng nhập]
-    
-    A --> B{Nhấn<br/>Đăng nhập Google}
-    B --> C[Chuyển hướng<br/>Google OAuth]
-    C --> D{Đăng nhập<br/>thành công?}
-    
-    D -- Không --> A
-    D -- Có --> E[Hộp thoại<br/>xin quyền Calendar]
-    
-    E --> F{Người dùng<br/>cấp quyền?}
-    F -- Từ chối --> G[Hiển thị<br/>thông báo lỗi]
-    G --> A
-    
-    F -- Đồng ý --> H[Lưu token<br/>& thông tin]
-    H --> Success([Đăng nhập thành công<br/>→ Màn hình chính])
-
-    %% ========== STYLING PASTEL ==========
-    classDef start fill:#C8E6C9,stroke:#81C784,stroke-width:2px,color:#2E7D32
-    classDef process fill:#BBDEFB,stroke:#64B5F6,stroke-width:2px,color:#1565C0
-    classDef decision fill:#FFE0B2,stroke:#FFB74D,stroke-width:2px,color:#EF6C00
-    classDef error fill:#FFCDD2,stroke:#E57373,stroke-width:2px,color:#D32F2F
-    classDef success fill:#DCEDC8,stroke:#AED581,stroke-width:2px,color:#558B2F
-    
-    class Start,Success success
-    class A,C,E,H process
-    class B,D,F decision
-    class G error
-```
-
----
-
-## 2. Luồng Chụp ảnh & Phân loại 📸
+## 1. Luồng Chụp ảnh & Phân loại 📸
 
 **Mục tiêu:** Cho phép người dùng chụp ảnh, hệ thống phân loại ảnh theo lịch học (từ Google Calendar) và lưu lại kết quả.
 
@@ -112,7 +53,7 @@ flowchart LR
 
 ---
 
-## 3. Luồng Tìm kiếm & Xem lại ảnh 🗂️
+## 2. Luồng Tìm kiếm & Xem lại ảnh 🗂️
 
 **Mục tiêu:** Cho phép người dùng xem lại ảnh đã chụp và tìm kiếm ảnh theo từ khóa hoặc theo thư mục (môn học, ngày học, v.v.).
 
@@ -160,7 +101,7 @@ flowchart LR
 ```
 ---
 
-## 4. Luồng Thêm Lịch 📅
+## 3. Luồng Thêm Lịch 📅
 
 **Mục tiêu:** Cho phép người dùng thủ công thêm các sự kiện, lịch học, hoặc ghi chú vào hệ thống và đồng bộ với Google Calendar.
 
@@ -215,7 +156,7 @@ flowchart LR
 
 ---
 
-## 5. Luồng Chỉnh sửa Chi tiết Ảnh 📝
+## 4. Luồng Chỉnh sửa Chi tiết Ảnh 📝
 
 **Mục tiêu:** Cho phép người dùng chỉnh sửa tên, thư mục (folder), tag (thẻ), và ghi chú (note) cho một ảnh đã chụp.
 
