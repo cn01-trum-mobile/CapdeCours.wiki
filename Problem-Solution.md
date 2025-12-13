@@ -15,7 +15,7 @@
 
 ## 💡 How – Giải pháp
 - Phát triển một **ứng dụng chụp ảnh chuyên biệt cho bài giảng** với giao diện tối giản.  
-- **Đồng bộ thời khóa biểu** (hoặc Google Calendar) để gắn ảnh với lịch học.  
+- **Đồng bộ thời khóa biểu** từ lịch của thiết bị người dùng để gắn ảnh với lịch học.  
 - Ảnh chụp sẽ được **tự động phân loại** theo:
   - 📘 Môn học  
   - 🗓️ Buổi học  
@@ -36,4 +36,4 @@
 ## 📍 Where – Bối cảnh sử dụng
 - Trong lớp học khi ghi lại bài giảng.  
 - Tại thư viện khi xem lại nội dung.  
-- Ở ký túc xá hay bất kỳ nơi nào cần **lưu, phân loại, tìm kiếm nhanh** ảnh bài giảng.  
+- Ở bất kỳ nơi nào cần **lưu, phân loại, tìm kiếm nhanh** ảnh bài giảng.  
