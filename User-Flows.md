@@ -134,12 +134,8 @@ flowchart LR
     C --> D{Nhấn<br/>Lưu}
     D --> E[Lưu vào<br/>database nội bộ]
     
-    E --> F{Đã cấp quyền<br/>Google Calendar?}
-    F -- Không --> G[Thông báo<br/>thành công]
-    F -- Có --> H[Đồng bộ với<br/>Google Calendar]
-    H --> G
-    
-    G --> Success([Quay lại<br/>Màn hình Lịch])
+        
+    E --> Success([Quay lại<br/>Màn hình Lịch])
 
     %% ========== STYLING PASTEL ==========
     classDef start fill:#FFF8E1,stroke:#FFD54F,stroke-width:2px,color:#FF8F00
