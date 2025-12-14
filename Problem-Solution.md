@@ -1,39 +1,51 @@
-# ❓ Vấn đề & Giải pháp
+## ❓ Vấn đề & Giải pháp
 
-## 🔎 Why – Tại sao?
-- Việc sử dụng **album mặc định** hoặc **tạo album thủ công** trên điện thoại thường rườm rà, không tối ưu cho sinh viên.  
-- Ảnh bài giảng dễ bị **“trôi dạt” lẫn với ảnh cá nhân**, gây khó khăn khi quản lý.  
-- Tốn nhiều thời gian tìm lại ảnh đúng buổi học khi cần ôn tập hoặc làm bài tập.  
-
----
-
-## 🚧 What – Thách thức
-- Cần một công cụ **nhanh – đơn giản – tự động**, giúp sinh viên tập trung học mà không phải bận tâm việc lưu trữ.  
-- Hệ thống phải **trực quan, dễ dùng**, không thêm gánh nặng thao tác cho người dùng.  
+### 💥 Pain point
+- Sinh viên thường chụp rất nhiều ảnh bài giảng nhưng **không có thói quen sắp xếp ngay sau khi chụp**.
+- Ảnh bài giảng dễ bị **trộn lẫn với ảnh cá nhân** trong thư viện mặc định.
+- Khi cần ôn tập, việc **tìm lại đúng ảnh theo môn học hoặc buổi học** trở nên mất thời gian và gây khó chịu.
+- Các công cụ lưu trữ ảnh hiện tại **thiếu ngữ cảnh thời gian và lịch học**, nên chưa hỗ trợ tốt cho nhu cầu học tập.
 
 ---
 
-## 💡 How – Giải pháp
-- Phát triển một **ứng dụng chụp ảnh chuyên biệt cho bài giảng** với giao diện tối giản.  
-- **Đồng bộ thời khóa biểu** từ lịch của thiết bị người dùng để gắn ảnh với lịch học.  
-- Ảnh chụp sẽ được **tự động phân loại** theo:
-  - 📘 Môn học  
-  - 🗓️ Buổi học  
-  - ⏰ Thời gian chụp  
-- Ảnh được đặt tên có cấu trúc rõ ràng:  
-```
-[Môn học][Buổi học][Thời gian]
-```
+### 🔎 Why – Tại sao vấn đề này tồn tại?
+- Điện thoại cho phép tạo album ảnh, nhưng vì **phải làm thủ công**, sinh viên thường **quên hoặc không duy trì việc sắp xếp**.
+- Ảnh bài giảng dễ bị trộn lẫn với ảnh cá nhân, dẫn đến khó quản lý và tốn thời gian tìm kiếm.
+- Các ứng dụng lưu trữ ảnh hiện có **chưa được thiết kế riêng cho việc tổ chức ảnh theo lịch học**.
 
 ---
 
-## 👥 Who – Đối tượng
-- Sinh viên, học sinh ở bất kỳ trường nào.  
-- Đặc biệt hữu ích cho những người thường xuyên chụp ảnh bài giảng và được phép dùng điện thoại trong lớp.  
+### 🚧 What – Thách thức
+- Cần một công cụ:
+  - **Chụp ảnh nhanh**
+  - **Phân loại tự động**
+  - **Dễ tìm lại**
+- Nhưng vẫn phải **đơn giản, trực quan**, không làm gián đoạn trải nghiệm học tập trên điện thoại.
 
 ---
 
-## 📍 Where – Bối cảnh sử dụng
-- Trong lớp học khi ghi lại bài giảng.  
-- Tại thư viện khi xem lại nội dung.  
-- Ở bất kỳ nơi nào cần **lưu, phân loại, tìm kiếm nhanh** ảnh bài giảng.  
+### 💡 How – Giải pháp
+- Phát triển một **ứng dụng chụp ảnh chuyên biệt cho bài giảng** với giao diện tối giản.
+- Ứng dụng sử dụng **app lịch mặc định trên điện thoại** làm nguồn chính  
+  (bao gồm lịch từ các tài khoản đã đăng nhập trên thiết bị).
+- Người dùng có thể **thêm nhanh một sự kiện lớp học đơn lẻ ngay trong app** khi cần.
+- Khi đến đúng thời gian học, ảnh chụp bằng app sẽ được:
+  - **Tự động phân loại** theo môn học, buổi học và thời gian chụp
+  - **Lưu vào thư viện của app** với tên file có cấu trúc rõ ràng: `[Môn học][Buổi học][Thời gian chụp]`
+
+
+---
+
+### 👥 Who – Đối tượng
+- Sinh viên, học sinh ở **bất kỳ trường nào** cho phép sử dụng điện thoại để chụp ảnh trong giờ học.
+- **Bất kỳ người dùng nào** có nhu cầu chụp ảnh và **phân loại nội dung dựa trên lịch cá nhân**  
+  (lịch học, lịch họp, lịch sinh hoạt).
+
+---
+
+### 📍 Where – Bối cảnh sử dụng
+- Trong lớp học khi chụp bài giảng.
+- Ở thư viện hoặc ký túc xá khi xem lại nội dung.
+- Bất kỳ đâu người dùng cần **chụp và tổ chức ảnh nhanh chóng theo ngữ cảnh thời gian**.
+
+
