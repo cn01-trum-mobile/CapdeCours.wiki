@@ -1,36 +1,78 @@
-# 📸 Quản lý Ảnh Chụp Bài Giảng cho Sinh viên
+# 📸 CapdeCours - Ứng dụng Quản lý ảnh chụp bài giảng
 > 💬 **"Chụp nhanh – Lưu gọn – Tìm dễ"**
+> 
+## 🎯 Tổng quan
+Sinh viên thường chụp ảnh bài giảng trên bảng hoặc slide trong quá trình học. Tuy nhiên, các ảnh này dễ bị trộn lẫn với ảnh cá nhân và không được tổ chức theo ngữ cảnh học tập, khiến việc tìm lại để ôn tập trở nên khó khăn.
 
-## 🎯 Giới thiệu
-Trong môi trường học tập hiện đại, việc **chụp ảnh bài giảng** (từ bảng viết tay hoặc slide trình chiếu) đã trở thành thói quen quen thuộc của sinh viên.  
-Tuy nhiên, sau một thời gian, số lượng ảnh tăng lên khiến việc **lưu trữ – phân loại – tìm kiếm** trở nên khó khăn.  
-
-Ứng dụng này được phát triển nhằm **giải quyết triệt để vấn đề trên**, giúp sinh viên:
-- 📷 **Chụp nhanh** mà không bỏ lỡ nội dung quan trọng  
-- 🗂️ **Lưu trữ gọn gàng**, có hệ thống  
-- 🔍 **Tìm kiếm dễ dàng** khi cần xem lại  
+Ứng dụng này được xây dựng để giải quyết *pain point* đó, giúp người dùng **chụp nhanh – lưu gọn – tìm dễ** mà không cần thao tác thủ công phức tạp.
 
 ---
+
+## ❓ Vấn đề & Giải pháp
+
+### 🔎 Why – Tại sao vấn đề này tồn tại?
+- Điện thoại cho phép tạo album ảnh, nhưng vì **phải làm thủ công**, sinh viên thường **quên hoặc không duy trì việc sắp xếp**.
+- Ảnh bài giảng dễ bị trộn lẫn với ảnh cá nhân, dẫn đến khó quản lý và tốn thời gian tìm kiếm.
+- Các ứng dụng lưu trữ ảnh hiện có **chưa được thiết kế riêng cho việc tổ chức ảnh theo lịch học**.
+
+---
+
+### 🚧 What – Thách thức
+- Cần một công cụ:
+  - **Chụp ảnh nhanh**
+  - **Phân loại tự động**
+  - **Dễ tìm lại**
+- Nhưng vẫn phải **đơn giản, trực quan**, không làm gián đoạn trải nghiệm học tập trên điện thoại.
+
+---
+
+### 💡 How – Giải pháp
+- Phát triển một **ứng dụng chụp ảnh chuyên biệt cho bài giảng** với giao diện tối giản.
+- Ứng dụng sử dụng **app lịch mặc định trên điện thoại** làm nguồn chính  
+  (bao gồm lịch từ các tài khoản đã đăng nhập trên thiết bị).
+- Người dùng có thể **thêm nhanh một sự kiện lớp học đơn lẻ ngay trong app** khi cần.
+- Khi đến đúng thời gian học, ảnh chụp bằng app sẽ được:
+  - **Tự động phân loại** theo môn học, buổi học và thời gian chụp
+  - **Lưu vào thư viện của app** với tên file có cấu trúc rõ ràng:
+`[Môn học][Buổi học][Thời gian chụp]`
+
+---
+
+### 👥 Who – Đối tượng 
+- Sinh viên, học sinh ở **bất kỳ trường nào** cho phép sử dụng điện thoại để chụp ảnh trong giờ học.
+- **Bất kỳ người dùng nào** có nhu cầu chụp ảnh và **phân loại nội dung dựa trên lịch cá nhân** (lịch học, lịch họp, lịch sinh hoạt).
+
+---
+
+### 📍 Where – Bối cảnh sử dụng
+- Trong lớp học khi chụp bài giảng.
+- Ở thư viện hoặc ký túc xá khi xem lại nội dung.
+- Bất kỳ đâu người dùng cần **chụp và tổ chức ảnh nhanh chóng theo ngữ cảnh thời gian**.
+
+---
+
 ## ✨ Core Features
-- Chụp nhanh & phân loại tự động theo thời khóa biểu.  
-- Ảnh được tổ chức khoa học theo cấu trúc định sẵn.  
-- Giao diện lưu trữ trực quan, dễ sử dụng.  
-- Tìm kiếm ảnh theo tên/buổi học/môn học.
+- Ứng dụng quản lý ảnh bài học **đơn giản & trực quan**.
+- **Kết nối với lịch** trên thiết bị/ Cho phép người dùng thêm sự kiện trong app.
+- Chụp ảnh nhanh và **phân loại tự động theo lịch**.
+- Ảnh được **tổ chức khoa học** theo cấu trúc thống nhất.
+
+---
 
 ## 🌟 Nice-to-have Features
-- Ghi chú (note) dưới ảnh.  
-- Recap cuối tuần: tổng hợp ảnh đã chụp.  
-- Chia sẻ ảnh cho bạn bè.  
-- Import ảnh từ thư viện ngoài.  
-- Ảnh chụp ngoài giờ → mục *“Ảnh lang thang”*.  
+- Ghi chú (note) dưới ảnh, tóm tắt nội dung chính.  
+- Recap cuối tuần: tổng hợp lại các ảnh đã chụp.  
+- Chia sẻ ảnh cho bạn bè trong danh sách liên hệ.  
+- Import ảnh từ thư viện bên ngoài.  
+- Ảnh chụp ngoài giờ học → đưa vào mục *“Ảnh lang thang”*, nhắc nhở người dùng phân loại thủ công.  
 - Ứng dụng hoạt động *offline*.  
 
 ---
 
-## 🌟 Mục tiêu
-- Tạo ra một công cụ **thân thiện với sinh viên**, tập trung vào **sự tiện lợi và tốc độ**.  
-- Hỗ trợ sinh viên **quản lý tri thức cá nhân** một cách hiệu quả hơn.  
-- Cung cấp nền tảng để mở rộng sang các tính năng nâng cao (như nhận diện chữ viết, chia sẻ nhóm học tập, đồng bộ đám mây).  
+## 🚀 Lợi ích
+- Sinh viên *không cần lo mất công tìm ảnh bài giảng*.  
+- Giúp *ôn tập nhanh chóng* trước kỳ thi.  
+- Tăng sự *ngăn nắp & hiệu quả* trong học tập.  
 
 ---
 
