@@ -1,7 +1,7 @@
 ## 📂 Mục lục Wiki
 
 ### 🏠 Giới thiệu
-- [Trang chủ](Home) – Tổng quan dự án, mục tiêu & tầm nhìn  
+- [Trang chủ](Home) – Tổng quan dự án
 - [Vấn đề & Giải pháp](Problem-Solution) – Pain points & cách ứng dụng xử lý  
 - [Khảo sát & Nghiên cứu](Đánh-giá-kết-quả-khảo-sát-và-nghiên-cứu-thị-trường) – Kết quả khảo sát, dữ liệu thị trường  
 
